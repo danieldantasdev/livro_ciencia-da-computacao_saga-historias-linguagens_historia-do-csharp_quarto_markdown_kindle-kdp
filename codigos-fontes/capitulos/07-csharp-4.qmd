@@ -4,7 +4,7 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Explicar o tipo `dynamic` e a motivação dele: a interoperabilidade com o COM (*Component Object Model*, modelo de objetos componentes) e com linguagens dinâmicas
+- Explicar o tipo `dynamic` e os cenários que ele atende, entre eles o acesso ao COM (*Component Object Model*, modelo de objetos componentes) e a linguagens dinâmicas
 - Mostrar argumentos nomeados, argumentos opcionais e a variância dos tipos genéricos, com um exemplo executável de cada um
 - Discutir, separando o que as fontes dizem do que o livro lê, o que o `dynamic` mudou na identidade estática da linguagem
 
@@ -14,9 +14,13 @@ Ao terminar este capítulo, você será capaz de:
 
 A página de histórico de versões da Microsoft Learn dá o C# 4.0 como lançado em abril de 2010, com o Visual Studio 2010, e lista quatro recursos: ligação dinâmica (*dynamic binding*), argumentos nomeados e opcionais, covariância e contravariância genéricas e tipos de interoperabilidade embutidos [@msl-historia-csharp]. Segundo a página, os tipos embutidos aliviaram o trabalho de distribuir os *assemblies* (unidades compiladas) de interoperabilidade com o COM. A variância ajuda sobretudo quem escreve bibliotecas e *frameworks* (arcabouços), e os argumentos nomeados e opcionais dispensam várias sobrecargas de métodos [@msl-historia-csharp].
 
-A mesma página faz um julgamento: nenhum desses recursos muda o paradigma da linguagem, e o recurso principal foi o `dynamic`, que permite ignorar a tipagem em tempo de compilação [@msl-historia-csharp]. O capítulo começa pela motivação, passa aos argumentos nomeados e opcionais e então trata do `dynamic` e da variância.
+A mesma página faz um julgamento: nenhum desses recursos muda o paradigma da linguagem, e o recurso principal foi o `dynamic`, que permite ignorar a tipagem em tempo de compilação [@msl-historia-csharp]. O capítulo começa pelos cenários apontados para a ligação dinâmica, passa aos argumentos nomeados e opcionais e então trata do `dynamic` e da variância.
 
-### A motivação: o COM, o Office e as linguagens dinâmicas
+### Os cenários: o COM, o Office, as linguagens dinâmicas e a reflexão
+
+O COM (*Component Object Model*, modelo de objetos componentes) é, segundo a Microsoft Learn, um sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que interagem entre si [@msl-com].
+
+Antes do lançamento do C# 4.0, uma postagem de blog de Charlie Calvert e Mads Torgersen apresentou o plano da equipe para a ligação dinâmica, com três cenários principais: a automação do Office e outros casos de interoperabilidade com o COM, o uso de tipos escritos em linguagens dinâmicas e um uso mais fácil da reflexão [@calvert-torgersen-2008-dynamic-lookup]. A página não traz a data, e o primeiro comentário é de 25 de janeiro de 2008. A sintaxe mostrada ali era provisória, com `dynamic` marcando um bloco de código, e não um tipo [@calvert-torgersen-2008-dynamic-lookup].
 
 A página da Learn sobre o acesso a objetos do Office, que usa a interoperabilidade com o COM, diz que o C# tem recursos que simplificam esse acesso: argumentos nomeados e opcionais, o tipo `dynamic` e a passagem de valores diretamente a parâmetros `ref` de métodos do COM [@msl-interop-office]. A página sobre argumentos nomeados e opcionais diz que eles facilitam muito as chamadas a interfaces do COM [@msl-argumentos-nomeados]. A página sobre o tipo `dynamic` acrescenta que o programador não precisa saber se o valor vem do COM, do IronPython, do DOM (*Document Object Model*, modelo de objetos do documento) do HTML (*HyperText Markup Language*, linguagem de marcação de hipertexto) ou de reflexão [@msl-tipo-dynamic].
 
@@ -193,7 +197,7 @@ Resposta: as fontes dizem que o `dynamic` é um tipo estático cujos objetos con
 
 - O C# 4.0, de abril de 2010, com o Visual Studio 2010, trouxe ligação dinâmica, argumentos nomeados e opcionais, variância genérica e tipos de interoperabilidade embutidos [@msl-historia-csharp].
 - A página de histórico considera que nenhum recurso do C# 4.0 muda o paradigma; a leitura do livro é que o C# segue de tipagem estática, e o `dynamic` é uma escolha feita variável por variável [@msl-historia-csharp; @msl-tipo-dynamic].
-- Parte da motivação foi o acesso ao COM e ao Office, e a interoperabilidade com linguagens dinâmicas [@msl-interop-office; @msl-tipo-dynamic].
+- Os cenários que Calvert e Torgersen apontaram para a ligação dinâmica foram a interoperabilidade com o COM, como na automação do Office, as linguagens dinâmicas e a reflexão [@calvert-torgersen-2008-dynamic-lookup].
 - Argumentos nomeados ligam o valor ao nome do parâmetro, e argumentos opcionais têm valor padrão e ficam no fim da lista [@msl-argumentos-nomeados].
 - O `dynamic` adia a verificação das operações para a execução, e os erros aparecem só lá [@msl-tipo-dynamic].
 - A covariância dos vetores existe desde o C# 1.0 e pode falhar na execução; a variância das interfaces e dos delegados genéricos entrou no C# 4.0, com `out` e `in`, só para tipos de referência [@lippert-variancia-2; @csharpfaq-variancia; @msl-variancia-genericos].
@@ -202,7 +206,7 @@ Resposta: as fontes dizem que o `dynamic` é um tipo estático cujos objetos con
 
 1. Execute o programa do capítulo, se tiver o SDK do .NET, e confira que a saída tem nove linhas.
 2. Quais são os quatro recursos do C# 4.0 que a página de histórico lista?
-3. Cite duas motivações para o `dynamic` que a Learn aponta.
+3. Cite dois dos três cenários que Calvert e Torgersen apontaram para a ligação dinâmica.
 4. Escreva uma chamada de `Descrever` que informe só o produto e a quantidade 2, com os argumentos em ordem trocada, e diga o que ela imprime.
 5. Cite duas regras sobre argumentos opcionais.
 6. O que acontece, em tempo de compilação e em tempo de execução, quando se chama um método inexistente em uma variável `dynamic`?
@@ -215,7 +219,7 @@ Resposta: as fontes dizem que o `dynamic` é um tipo estático cujos objetos con
 
 1. A saída é a das nove linhas mostradas no capítulo.
 2. Ligação dinâmica, argumentos nomeados e opcionais, covariância e contravariância genéricas e tipos de interoperabilidade embutidos [@msl-historia-csharp].
-3. A interoperabilidade com o COM e com linguagens dinâmicas, como o IronPython [@msl-interop-office; @msl-tipo-dynamic].
+3. Por exemplo: a interoperabilidade com o COM, como na automação do Office, e o uso de tipos escritos em linguagens dinâmicas, como o IronPython; o terceiro é a reflexão [@calvert-torgersen-2008-dynamic-lookup].
 4. `Pedido.Descrever(quantidade: 2, produto: "régua")` imprime `régua x2 em BRL`; a moeda usa o valor padrão [@msl-argumentos-nomeados].
 5. Por exemplo: os parâmetros opcionais ficam no fim da lista; o valor padrão tem de ser uma constante, `new` de um tipo de valor ou `default`; não há lacunas com vírgulas na chamada [@msl-argumentos-nomeados].
 6. O compilador não confere a chamada e o código compila; o erro aparece só na execução [@msl-tipo-dynamic].
