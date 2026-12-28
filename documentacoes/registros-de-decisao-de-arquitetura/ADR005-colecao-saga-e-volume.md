@@ -10,7 +10,7 @@ O repositório central passou a organizar os livros em coleção › saga › vo
 
 ## Opções consideradas
 
-1. **Manter o ADR004:** nada muda aqui, mas os documentos passam a divergir da lista do repositório central e do livro do .NET.
+1. **Manter o ADR004:** nada muda aqui, mas os documentos passam a divergir da lista do repositório central e do nome do repositório do livro do .NET.
 2. **Seguir a lista do repositório central:** os dois livros ganham a coleção, e o do .NET muda de saga.
 
 ## Decisão
@@ -28,4 +28,5 @@ O número do volume continua por definir: enquanto isso, o texto, a capa e o doc
 
 - O `CLAUDE.md`, o `README.md` e a descrição do repositório trazem a coleção.
 - A coleção na capa, no miolo e na ficha da KDP fica fora desta decisão e espera a [tarefa 336 do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/issues/336).
-- O que o ADR004 decidiu sobre a capa e a pasta dela continua valendo.
+- O repositório do livro do .NET mudou de nome, e os links daqui para ele foram trocados; o nome deste repositório não muda.
+- Continuam valendo as consequências do ADR004 sobre a capa e a pasta dela, o ADR001 e o ADR002, a hierarquia que começa em Ciência da Computação (sem "Biblioteca de Computação") e o número do volume definido antes da publicação (tarefa #69), porque a série da KDP pede um número inteiro.
