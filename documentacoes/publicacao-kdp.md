@@ -85,7 +85,7 @@ Configuração no painel, em Biblioteca, "Criar série":
 
 A série é nova no painel: a que existe lá ("Histórias da Computação", criada por causa do livro do .NET) não é a deste livro. O número do livro é 94, fixado pelo Daniel em 28/12/2026 (tarefa #269).
 
-Descrição da série (o painel mostra o limite de 4.000). Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas.
+Descrição da série (o painel mostra o limite de 4.000). Os três títulos ("O que a saga faz de diferente", "Neste volume" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas.
 
 > Histórias das Linguagens de Programação é uma saga que conta de onde vêm as linguagens de que quem programa depende todo dia. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
 >

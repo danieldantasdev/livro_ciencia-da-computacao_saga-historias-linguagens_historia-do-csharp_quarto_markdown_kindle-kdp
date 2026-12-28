@@ -14,7 +14,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Tocar numa citação leva à entrada dela na lista de referências, no EPUB e no PDF (tarefa #254).
 - Contatos do autor na página "Sobre o autor" (tarefa #251).
 - Dois diagramas: o mapa do fluxo de ponta a ponta e a verificação semanal de links (tarefa #241).
-- EPUB com a capa dentro, só para ler em qualquer leitor: `quarto render --to epub -M epub-cover-image:capa/volume-1/capa.jpg --output-dir _book/com-capa` (dentro de `codigos-fontes/`) o gera, com o mesmo nome do EPUB da KDP, só em `_book/com-capa/`. O EPUB que vai à KDP continua sem a capa dentro, e o `publicacao-kdp.md` diz qual dos dois enviar. A CI e a release geram o mesmo arquivo pela entrada `capa-do-epub` do modelo central, com `-com-capa` no nome, e o anexam à release ao lado do EPUB e do PDF (tarefas #204, #206 e #208).
+- EPUB com a capa dentro, só para ler em qualquer leitor: `quarto render --to epub -M epub-cover-image:capa/volume-94/capa.jpg --output-dir _book/com-capa` (dentro de `codigos-fontes/`) o gera, com o mesmo nome do EPUB da KDP, só em `_book/com-capa/`. O EPUB que vai à KDP continua sem a capa dentro, e o `publicacao-kdp.md` diz qual dos dois enviar. A CI e a release geram o mesmo arquivo pela entrada `capa-do-epub` do modelo central, com `-com-capa` no nome, e o anexam à release ao lado do EPUB e do PDF (tarefas #204, #206 e #208).
 
 ### Alterado
 
@@ -28,13 +28,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - A seção "Sobre o autor" detalha a atuação em análise, arquitetura e desenvolvimento, a trajetória e a formação (tarefa #263).
 - A palavra e o número de uma referência ("capítulo 3", "Tabela 2.1") são um link só, no EPUB e no PDF; em listas ("capítulos 2 e 3"), cada número continua sendo o seu link (tarefa #253).
 - O documento de publicação traz a descrição da série e a do livro como estão no painel da KDP (tarefa #249).
-- O livro e os textos do painel citam o volume 2 sem dizer que ele ainda não foi publicado (tarefa #245).
+- O livro e os textos do painel citam o livro do .NET sem dizer que ele ainda não foi publicado (tarefa #245).
 - Diagramas do livro conferidos contra o repositório: sete corrigidos ou completados (tarefa #241).
 - A publicação passa a reprovar quando o EPUBCheck aponta erro num dos EPUBs, como já acontece nos PRs (tarefa #237).
-- O sumário do PDF agrupa os capítulos nas seis partes do livro, como no volume 2, e cada parte ganha uma página de abertura; o índice do EPUB ganha as partes pela tarefa #231 (tarefa #222).
+- O sumário do PDF agrupa os capítulos nas seis partes do livro, como no livro do .NET, e cada parte ganha uma página de abertura; o índice do EPUB ganha as partes pela tarefa #231 (tarefa #222).
 - O CI passa a renderizar com o `mmdc` cada diagrama Mermaid de `documentacoes/diagramas/` e reprova o PR em que um diagrama tem sintaxe que o Mermaid não aceita (tarefa #220).
 - O CI passa a reprovar o PR em que o `gerar-capa.sh` do livro difere do script do repositório central, que é a fonte única da capa (ADR013; tarefa #218).
-- O `gerar-capa.sh` passa a ser a cópia do script do repositório central (ADR013): o `dados.env` deixa de ser executado e passa a ser validado, e a capa gerada é a mesma. De dentro de `capa/`, o comando é `sh gerar-capa.sh volume-1` (tarefas #212 e #214).
+- O `gerar-capa.sh` passa a ser a cópia do script do repositório central (ADR013): o `dados.env` deixa de ser executado e passa a ser validado, e a capa gerada é a mesma. De dentro de `capa/`, o comando é `sh gerar-capa.sh volume-94` (tarefas #212 e #214).
 - A conferência de termos a evitar passa a ler também os documentos de `documentacoes/` e os arquivos de `codigos-fontes/capa/`, e não só os capítulos, os apêndices e o prefácio; os termos achados lá foram corrigidos (tarefa #210).
 
 ### Corrigido

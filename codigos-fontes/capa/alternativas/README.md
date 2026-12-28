@@ -1,6 +1,6 @@
-# Capas alternativas do volume 1
+# Capas alternativas deste livro
 
-Na troca da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **B, o trocadilho**, na versão em índigo e lilás, ajustada a pedido dele: o `C` grande com os quatro sinais de mais saiu, e a capa ficou só com o código, um programa que executa `C`, `C++` e `C++++` e dá o foco na última saída (`b4-trocadilho-programa-roxa`). Ela virou a capa do volume 1 (ADR003) e é gerada pelo `modelo.svg`; as outras, inclusive a versão clara (`b5`) e a capa anterior (`d`), ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. Todas têm 1600 x 2560 px.
+Na troca da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **B, o trocadilho**, na versão em índigo e lilás, ajustada a pedido dele: o `C` grande com os quatro sinais de mais saiu, e a capa ficou só com o código, um programa que executa `C`, `C++` e `C++++` e dá o foco na última saída (`b4-trocadilho-programa-roxa`). Ela virou a capa do livro (ADR003) e é gerada pelo `modelo.svg`; as outras, inclusive a versão clara (`b5`) e a capa anterior (`d`), ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. Todas têm 1600 x 2560 px. Os arquivos são de antes da saga e do número atuais: servem de referência de desenho e de cores, não de capa pronta.
 
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Na troca da capa, o Daniel pediu as variantes lado a lado para escolher. A escol
 
 Cada variante tem o SVG (`NOME.svg`) e a prévia (`NOME.jpg`, 1600 x 2560 px). Não há imagem de terceiros: tudo é desenhado em SVG, com as fontes da pasta `../fontes/` (Source Serif 4, Inter e JetBrains Mono, todas OFL 1.1), e por isso a pasta não tem arquivo de créditos. O roxo do miolo `#5B3BB0` é a cor de família nas capas claras; nas escuras o destaque é o lilás `#B794F6`.
 
-A gravura de domínio público, que o volume 2 usou, não foi feita: nenhuma imagem com fonte e licença conferidas foi escolhida para o C#.
+A gravura de domínio público, que o livro do .NET usou, não foi feita: nenhuma imagem com fonte e licença conferidas foi escolhida para o C#.
 
 ## Como refazer a prévia
 
