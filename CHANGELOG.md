@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- ADR005, que substitui o ADR004: os livros seguem a organização coleção › saga › volume, o do C# e o do .NET na coleção "O sistema e as linguagens", e o do .NET passa à saga Histórias dos Ambientes de Execução (tarefa #278).
 - Plano de lançamento (`documentacoes/plano-de-lancamento.md`): o que falta fazer antes, no dia e depois da publicação (tarefa #270).
 - Tocar numa citação leva à entrada dela na lista de referências, no EPUB e no PDF (tarefa #254).
 - Contatos do autor na página "Sobre o autor" (tarefa #251).

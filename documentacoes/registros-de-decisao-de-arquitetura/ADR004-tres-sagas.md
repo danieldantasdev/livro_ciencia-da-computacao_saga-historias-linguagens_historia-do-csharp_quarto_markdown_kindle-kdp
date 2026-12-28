@@ -1,6 +1,6 @@
 # ADR004: três sagas em Ciência da Computação
 
-- **Situação:** Aceito
+- **Situação:** Substituído por ADR005
 - **Data:** 2026-12-23
 - **Tarefa:** #267
 
