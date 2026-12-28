@@ -4,7 +4,7 @@ A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em
 
 ## Pastas
 
-- `modelo.svg` e `gerar-capa.sh`: a estrutura fixa da capa (faixa da coleção no alto, título, bloco de código, faixa da saga e autor), com marcas `@@...@@` no lugar do que muda por volume, e o script que a gera; os dois são cópias do repositório central (`modelo-da-capa.svg` e `gerar-capa.sh`), comuns a todos os livros (o `modelo.svg` do livro do .NET muda pela tarefa 343 do repositório dele)
+- `modelo.svg` e `gerar-capa.sh`: a estrutura fixa da capa (faixa da coleção no alto, título, bloco de código, faixa da saga e autor), com marcas `@@...@@` no lugar do que muda por volume, e o script que a gera; os dois são cópias do repositório central (`modelo-da-capa.svg` e `gerar-capa.sh`), comuns a todos os livros (o `modelo.svg` do livro do .NET muda pela tarefa 343 do repositório dele); a regra 9 confere só o `gerar-capa.sh`, e a igualdade do `modelo.svg` se confere à mão
 - `fontes/`: Source Serif 4 (só a capa usa), Inter e JetBrains Mono (só o bloco de código da capa e as variantes de código usam), com as licenças OFL 1.1
 - `alternativas/`: as capas deste livro que foram propostas (a em uso é a `b4-trocadilho-programa-roxa`, de que o modelo hoje difere na faixa da coleção, na saga e na falta do número do volume, e a capa anterior está lá como `d-degraus-das-versoes`), cada uma com o SVG e a prévia em JPEG; veja o [README dela](alternativas/README.md)
 - `volume-a-verificar/`: `dados.env` (textos e cores), `codigo.svg` (o bloco de código da capa, com os números de linha, o destaque e o `dotnet run`) e `capa.jpg` (o resultado)
