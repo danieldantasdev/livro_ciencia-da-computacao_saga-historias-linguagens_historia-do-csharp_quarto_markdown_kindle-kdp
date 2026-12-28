@@ -96,7 +96,7 @@ As tabelas são divididas por período, e dentro de cada uma as linhas seguem a 
 | jul. 2015 | C# 6.0, com o Visual Studio 2015 e o Roslyn | [-@sec-roslyn-csharp-6] | [@msl-historia-csharp] |
 | 30 nov. 2015 | TypeScript 1.7 habilita `async` e `await` para alvos ECMAScript 6 | [-@sec-comparacoes] | [@typescript-2015-versao-1-7] |
 | fev. 2016 | Kotlin 1.0 | [-@sec-comparacoes] | [@kotlin-2016-versao-1-0] |
-| 19 maio 2016 | Entrevista de Torgersen e Campbell a Tim Anderson, do *The Register* | [-@sec-pessoas-comunidade] e [-@sec-licoes-futuro] | [@register-2016-torgersen-campbell] |
+| 19 maio 2016 | Publicação da entrevista de Torgersen e Campbell a Tim Anderson, do *The Register*, feita no fim de abril | [-@sec-pessoas-comunidade] e [-@sec-licoes-futuro] | [@register-2016-torgersen-campbell] |
 | 24 ago. 2016 | Postagem de prévia sobre o C# 7.0 | [-@sec-csharp-7] e [-@sec-pessoas-comunidade] | [@torgersen-2016-csharp7-previa] |
 | 22 set. 2016 | TypeScript 2.0 traz tipos não anuláveis, com `--strictNullChecks` | [-@sec-comparacoes] | [@typescript-2016-versao-2-0] |
 | 9 fev. 2017 | Notas de 2013 e de 2014 entram no `csharplang` | [-@sec-design-em-aberto] | [@csharplang-commit-notas-2017] |

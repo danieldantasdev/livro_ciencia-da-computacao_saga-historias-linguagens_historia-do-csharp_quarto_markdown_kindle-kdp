@@ -22,7 +22,7 @@ A equipe original de design e a divisão de trabalho de 2003 estão no capítulo
 
 A retrospectiva do primeiro ano de código aberto do Roslyn, de 6 de abril de 2015, diz que Hejlsberg tornou público o código, ao vivo, no palco, em 3 de abril de 2014 [@green-2015-roslyn-ano-aberto].
 
-Mads Torgersen aparece com dois cargos, em datas diferentes. A entrevista de 19 de maio de 2016 a Tim Anderson, do *The Register*, o apresenta como *Program Manager* (gerente de programa) da linguagem C# [@register-2016-torgersen-campbell]. No blog do .NET, ele assina a postagem sobre o C# 7.0, de 24 de agosto de 2016, e a que anuncia o C# 11, de 8 de novembro de 2022, e o perfil dele, em dezembro de 2026, traz *C# Lead Designer* (projetista-chefe do C#) [@torgersen-2016-csharp7-previa; @torgersen-2022-csharp-11]. As páginas não dizem quando ele passou de um cargo ao outro.
+Mads Torgersen aparece com dois cargos, em datas diferentes. A entrevista publicada em 19 de maio de 2016 por Tim Anderson, do *The Register*, o apresenta como *Program Manager* (gerente de programa) da linguagem C# [@register-2016-torgersen-campbell]. No blog do .NET, ele assina a postagem sobre o C# 7.0, de 24 de agosto de 2016, e a que anuncia o C# 11, de 8 de novembro de 2022, e o perfil dele, em dezembro de 2026, traz *C# Lead Designer* (projetista-chefe do C#) [@torgersen-2016-csharp7-previa; @torgersen-2022-csharp-11]. As páginas não dizem quando ele passou de um cargo ao outro.
 
 Kathleen Dollard assina a postagem sobre o C# 10, de 8 de novembro de 2021, e a sobre a prévia do C# 13, de 9 de julho de 2024; o perfil traz *Principal Program Manager* (gerente de programa principal) [@dollard-2021-csharp-10; @dollard-2024-csharp-13-previa].
 
@@ -89,7 +89,7 @@ A @tbl-linha-pessoas reúne os marcos, na ordem das datas das fontes.
 | 13 out. 2003 | Mensagem de Icaza sobre o início do Mono | [@icaza-2003-inicio-mono] |
 | 13 set. 2005 | Comunicado da Microsoft sobre a conferência de desenvolvedores | [@ms-2005-pdc-anuncio] |
 | 3 abr. 2014 | Código do Roslyn aberto e anúncio da .NET Foundation (fatos; a retrospectiva é de 2015) | [@green-2015-roslyn-ano-aberto; @somasegar-2014-fundacao-dotnet] |
-| 19 maio 2016 | Entrevista em que Torgersen aparece como Program Manager da linguagem C# | [@register-2016-torgersen-campbell] |
+| 19 maio 2016 | Publicação da entrevista em que Torgersen aparece como Program Manager da linguagem C# | [@register-2016-torgersen-campbell] |
 | 24 ago. 2016 | Postagem sobre o C# 7.0 assinada por Torgersen | [@torgersen-2016-csharp7-previa] |
 | 8 nov. 2021 | Postagem sobre o C# 10 assinada por Dollard | [@dollard-2021-csharp-10] |
 | 2026 (estado de 18 dez.) | 16ª .NET Conf, segundo o site do evento | [@dotnetconf-2026] |
@@ -100,9 +100,9 @@ A @tbl-linha-pessoas reúne os marcos, na ordem das datas das fontes.
 
 ### Exemplo 1: o cargo na data da fonte
 
-O que a entrevista de maio de 2016 e a postagem de agosto de 2016 permitem afirmar sobre o cargo de Torgersen?
+O que a entrevista publicada em maio de 2016 e a postagem de agosto de 2016 permitem afirmar sobre o cargo de Torgersen?
 
-Resposta: que, em 19 de maio de 2016, ele era apresentado como *Program Manager* da linguagem C# [@register-2016-torgersen-campbell]. A postagem de agosto traz *C# Lead Designer*, mas no perfil do autor, consultado em dezembro de 2026 [@torgersen-2016-csharp7-previa]; ela não prova que o cargo já fosse esse em 2016.
+Resposta: que, na entrevista publicada em 19 de maio de 2016, ele é apresentado como *Program Manager* da linguagem C# [@register-2016-torgersen-campbell]. A postagem de agosto traz *C# Lead Designer*, mas no perfil do autor, consultado em dezembro de 2026 [@torgersen-2016-csharp7-previa]; ela não prova que o cargo já fosse esse em 2016.
 
 ### Exemplo 2: o cuidado com a mensagem de Icaza
 
@@ -119,7 +119,7 @@ Resposta: uma organização independente, criada para estimular o desenvolviment
 ## Resumo
 
 - O livro só registra o que há de público e de relevante sobre uma pessoa, com fonte e com a data em que ela dá o cargo, e não faz biografias.
-- Torgersen é apresentado como Program Manager em maio de 2016, e o perfil dele no blog do .NET traz C# Lead Designer em dezembro de 2026; o de Dollard traz Principal Program Manager [@register-2016-torgersen-campbell; @torgersen-2016-csharp7-previa; @dollard-2021-csharp-10].
+- Torgersen é apresentado como Program Manager na entrevista publicada em maio de 2016, e o perfil dele no blog do .NET traz C# Lead Designer em dezembro de 2026; o de Dollard traz Principal Program Manager [@register-2016-torgersen-campbell; @torgersen-2016-csharp7-previa; @dollard-2021-csharp-10].
 - Parte do que se sabe do porquê dos recursos vem de blogs e artigos de quem trabalha neles ou perto deles, e a maioria é do fabricante [@lippert-2007-variancia-parte-1].
 - O Mono nasceu fora da Microsoft, e o relato do começo é de Icaza, mais de dois anos depois do lançamento [@icaza-2003-inicio-mono].
 - A .NET Foundation foi anunciada em 3 de abril de 2014, com 24 projetos, entre eles o Roslyn e bibliotecas da Xamarin [@somasegar-2014-fundacao-dotnet].

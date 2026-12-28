@@ -73,7 +73,7 @@ Quando um fato não pôde ser confirmado nas fontes do livro, o capítulo diz is
 | [-@sec-csharp-1] | o que mais foi distribuído na PDC de julho de 2000 e a correspondência das demais edições do ECMA-334 com as versões V1 a V7 e os números da ISO, ditos no texto como não confirmados |
 | [-@sec-csharp-2] | a data do anúncio do C# 2.0 em si, a de uma especificação preliminar anterior e a documentação da Oracle que liga o JSR 14 à versão 5.0, ditas no texto como não consultadas |
 | [-@sec-csharp-3] | a especificação preliminar do C# 3.0 de 2005 em fonte oficial, as linguagens de consulta como influência e os depoimentos de Hejlsberg, ditos no texto como não consultados |
-| [-@sec-csharp-4] | as datas das demais partes da série de Lippert e o *whitepaper* do C# 4.0, ditos no texto como não consultados |
+| [-@sec-csharp-4] | o *whitepaper* do C# 4.0, dito no texto como não consultado |
 | [-@sec-csharp-5] | os artigos de época de Lucian Wischik sobre o design do `async`, ditos no texto como não consultados |
 | [-@sec-roslyn-csharp-6] | como o Visual Studio consultava o compilador anterior, o arquivo de licença do Roslyn em 2014, as notas de versão do C# 6.0 e as palestras da equipe, ditos no texto como não consultados |
 | [-@sec-design-em-aberto] | as palestras de Torgersen e o blog do .NET sobre o processo de design, ditos no texto como não consultados |
