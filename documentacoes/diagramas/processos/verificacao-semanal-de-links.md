@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** publicação
 - **Descreve:** `.github/workflows/verificar-links.yml`, `codigos-fontes/referencias.bib`
-- **Última conferência:** 2026-12-27
+- **Última conferência:** 2026-12-28
 
 ```mermaid
 flowchart TD

@@ -24,7 +24,7 @@ A @fig-seis-licoes-e-episodios mostra cada lição com o seu episódio.
 
 O episódio está no capítulo [-@sec-csharp-1]. Anders Hejlsberg explicou em 2003 que o C# não torna os métodos virtuais por padrão, em parte por uma razão de versionamento: declarar um método virtual em uma interface de programação (API) é prometer um contrato de saída, e não só de entrada [@artima-2003-virtual]. Sobre as exceções verificadas, ele apontou o mesmo tipo de problema: acrescentar uma exceção à declaração de um método já publicado quebra quem o chama, do mesmo modo que acrescentar um método a uma interface publicada [@artima-2003-excecoes].
 
-O mesmo problema reaparece no capítulo [-@sec-csharp-8]. Os métodos de interface padrão, do C# 8.0, existem para acrescentar membros a uma interface já publicada [@msl-interfaces-padrao]. A leitura do livro é que a lição é a mesma nos três casos: o que a linguagem ou a biblioteca promete para fora é custoso de mudar depois, e por isso as decisões de 2003 e o recurso de 2019 giram em torno de como evoluir um contrato sem quebrar quem já o usa.
+O mesmo problema reaparece no capítulo [-@sec-csharp-8]. Os métodos de interface padrão chegaram com o C# 8.0 [@msl-historia-csharp]. O cenário mais comum para eles é acrescentar com segurança membros a uma interface já publicada [@msl-interfaces-padrao]. A leitura do livro é que a lição é a mesma nos três casos: o que a linguagem ou a biblioteca promete para fora é custoso de mudar depois, e por isso as decisões de 2003 e o recurso de 2019 giram em torno de como evoluir um contrato sem quebrar quem já o usa.
 
 ### Segunda lição: um recurso geral vale mais que um recurso especial
 
@@ -44,11 +44,11 @@ Na mesma entrevista, Torgersen disse que a equipe praticamente abriu o código d
 
 O episódio está no capítulo [-@sec-csharp-4]. A documentação da Microsoft Learn apresenta o `dynamic` como um tipo estático cujos objetos contornam a verificação estática [@msl-tipo-dynamic]. Antes do lançamento do recurso, uma postagem de blog de Charlie Calvert e Mads Torgersen, da Microsoft, apontou como cenários da ligação dinâmica a interoperabilidade com o COM (*Component Object Model*, modelo de objetos componentes), as linguagens dinâmicas e a reflexão [@calvert-torgersen-2008-dynamic-lookup]. O COM é um sistema para criar componentes binários de software que podem interagir entre si [@msl-com].
 
-Em 2016, Torgersen disse que o `dynamic` foi o último recurso desenhado ainda sob a premissa de que os computadores do ano seguinte seriam maiores. Disse também que, por ser um recurso pesado, ficou menos útil do que poderia ter sido, porque pouco depois a revolução dos dispositivos móveis fez os aparelhos ficarem menores [@register-2016-torgersen-campbell]. Ele resumiu que não se prevê o futuro certo todas as vezes. É a avaliação de quem desenhou, sobre um recurso da própria equipe, e não uma medição de uso. A leitura do livro é que a lição é a humildade de datar a premissa junto com a decisão.
+Em 2016, Torgersen disse que o `dynamic` foi o último recurso desenhado ainda sob a premissa de que os computadores do ano seguinte seriam maiores. Disse também que, por ser um recurso pesado, ficou menos útil do que poderia ter sido, porque, quase na mesma época em que ele foi desenhado, começou a revolução dos dispositivos móveis, e os aparelhos passaram a ficar menores [@register-2016-torgersen-campbell]. Ele resumiu que não se prevê o futuro certo todas as vezes. É a avaliação de quem desenhou, sobre um recurso da própria equipe, e não uma medição de uso. A leitura do livro é que a lição é a humildade de datar a premissa junto com a decisão.
 
 ### Quinta lição: corrigir um erro antigo leva anos e passa por avisos
 
-O episódio está no capítulo [-@sec-csharp-8]. Na entrevista de 2016, Torgersen disse que o `null` era uma das coisas de que a equipe se arrependia e lembrou a fala de Tony Hoare sobre o próprio erro. Descreveu a ideia de marcar com um ponto de interrogação o tipo que aceita nulo e de usar análise de fluxo para checar o uso. Disse também que o recurso não estaria na versão seguinte, mas na posterior [@register-2016-torgersen-campbell]. Os tipos de referência anuláveis chegaram ao C# 8.0, de setembro de 2019 [@msl-historia-csharp].
+O episódio está no capítulo [-@sec-csharp-8]. Na entrevista de 2016, Torgersen disse que o `null` era uma das coisas de que a equipe se arrependia e lembrou a fala de Tony Hoare sobre o próprio erro. Descreveu a ideia de marcar com um ponto de interrogação o tipo que aceita nulo e de usar análise de fluxo para checar o uso. Disse também que o recurso não estaria na versão seguinte e que a equipe pensava em incluí-lo na posterior [@register-2016-torgersen-campbell]. Os tipos de referência anuláveis chegaram ao C# 8.0, de setembro de 2019 [@msl-historia-csharp].
 
 O compilador aplica o recurso por avisos, e não por erros [@torgersen-2017-referencias-anulaveis], e a adoção em código existente avança por contexto, com a propriedade `Nullable` e a diretiva `#nullable` [@msl-anulaveis-migracao]. A leitura do livro é que o caminho de 2016 a 2019 e a escolha por avisos mostram a mesma lição: corrigir um erro que o código existente já carrega exige um design que deixe cada projeto escolher quando entrar.
 
@@ -152,7 +152,7 @@ A @tbl-linha-licoes reúne os episódios em que as lições se apoiam.
 | 13 set. 2005 | LINQ anunciado na *Professional Developers Conference* | [@ms-2005-pdc-anuncio] |
 | 3 abr. 2014 | Código do Roslyn aberto | [@green-2015-roslyn-ano-aberto] |
 | out. 2014 | `nameof` com ao menos cinco versões de especificação | [@ldm-2014-10-15] |
-| 19 maio 2016 | Entrevista de Torgersen e Campbell a Tim Anderson, do *The Register* | [@register-2016-torgersen-campbell] |
+| 19 maio 2016 | Publicação da entrevista de Torgersen e Campbell a Tim Anderson, do *The Register*, feita no fim de abril | [@register-2016-torgersen-campbell] |
 | set. 2019 | C# 8.0 traz os tipos de referência anuláveis | [@msl-historia-csharp] |
 | 10 nov. 2020 | Postagem do C# 9 com `record` no lugar de `data class` | [@torgersen-2020-csharp-9] |
 | 9 jul. 2024 | Tipos de extensão adiados para as prévias do C# 14 | [@dollard-2024-csharp-13-previa] |
@@ -208,7 +208,7 @@ Resposta: que qualquer mudança incompatível em potencial é considerada com cu
 ## Gabarito dos exercícios {.unnumbered}
 
 1. O versionamento: declarar um método virtual em uma API é prometer um contrato de saída, e não só de entrada [@artima-2003-virtual].
-2. Permitem acrescentar membros a uma interface já publicada [@msl-interfaces-padrao]. A leitura do livro é que é o mesmo problema de evoluir um contrato sem quebrar quem o usa, que Hejlsberg descreve em 2003 para as exceções verificadas [@artima-2003-excecoes].
+2. No cenário mais comum, o de acrescentar com segurança membros a uma interface já publicada [@msl-interfaces-padrao]. A leitura do livro é que é o mesmo problema de evoluir um contrato sem quebrar quem o usa, que Hejlsberg descreve em 2003 para as exceções verificadas [@artima-2003-excecoes].
 3. A inferência de tipo, os inicializadores, os tipos anônimos, os métodos de extensão, as expressões lambda e as árvores de expressão, como o capítulo [-@sec-csharp-3] conta [@box-hejlsberg-2007-linq; @msl-recursos-linq].
 4. O `nameof`, com ao menos cinco versões de especificação até outubro de 2014; o `data class` de maio de 2020, que virou `record` em novembro; e os tipos de extensão, adiados em julho de 2024 [@ldm-2014-10-15; @torgersen-2020-csharp-9; @dollard-2024-csharp-13-previa].
 5. O SDK do Roslyn dá a quem escreve ferramentas o que o compilador sabe do código [@msl-roslyn-sdk]; a leitura do livro é que parte do que se espera de uma linguagem passou a ser feita fora do compilador, por analisadores e geradores de código-fonte [@green-2015-roslyn-ano-aberto].
