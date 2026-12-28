@@ -36,7 +36,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
-- Capítulos 7, 17 e 19 e apêndices: a data de maio de 2016 passa a ser dita como a de publicação da entrevista, as paráfrases recuperam as ressalvas das fontes, o C# 8.0 dos métodos de interface padrão ganha fonte, as páginas sobre variância passam a informar a data da última atualização e dois títulos das referências são corrigidos (tarefa #283).
+- Capítulos 7, 17 e 19 e apêndices: a data de maio de 2016 passa a ser dita como a de publicação da entrevista, as paráfrases recuperam as ressalvas das fontes, o C# 8.0 dos métodos de interface padrão ganha fonte, o livro passa a informar a data da última atualização das páginas sobre variância e dois títulos das referências são corrigidos (tarefa #283).
 - Os capítulos 7 e 19 trocam a motivação do `dynamic`, que as fontes citadas não afirmavam, pelos cenários que a equipe apontou antes do lançamento; o nome por extenso do COM ganha fonte, e a definição de COM no glossário muda junto (tarefa #281).
 - Achados da leitura do livro inteiro: a data da primeira parte da série de Lippert é a mesma em todo o livro, as remissões entre capítulos levam ao que o capítulo citado conta, a expressão `switch` é explicada antes de ser usada, e cada termo tem uma só tradução (tarefa #273).
 - Os links do PDF (sumário, referências, citações e endereços) saem na cor roxa (tarefa #260).
