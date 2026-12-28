@@ -8,7 +8,7 @@ Cada livro conta a história de um assunto. Os livros de um mesmo tema formam um
 
 ## As sagas da coleção {.unnumbered .unlisted}
 
-Esta era a lista em dezembro de 2026; nem todas as sagas tinham livro publicado.
+Esta era a lista em dezembro de 2026; ter o nome nela não quer dizer que a saga já tivesse livro publicado.
 
 - Histórias dos Sistemas Operacionais
 - Histórias dos Sistemas de Arquivos
