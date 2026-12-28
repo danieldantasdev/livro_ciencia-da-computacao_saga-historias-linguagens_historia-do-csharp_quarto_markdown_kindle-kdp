@@ -17,7 +17,6 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- Os capítulos 7 e 19 trocam a motivação do `dynamic`, que as fontes citadas não afirmavam, pelos cenários que a equipe apontou antes do lançamento; o nome por extenso do COM ganha fonte, e a definição de COM no glossário muda junto (tarefa #281).
 - As siglas CLR e COM têm a mesma tradução em todo o livro, igual à do livro do .NET: "ambiente comum de execução de linguagens" e "modelo de objetos componentes" (tarefa #279).
 - O livro liga os capítulos que tratam do mesmo assunto (genéricos, operadores em interfaces e construtores primários), o apêndice A ganha os marcos da Ecma e da ISO, o capítulo 17 diz quando cada fonte dá o cargo de uma pessoa, porque o do blog do .NET vem do perfil atual do autor, e o capítulo 6 diz o que Erik Meijer escreveu sobre a base do LINQ (tarefa #276).
 - A geração das figuras e as conferências dos apêndices e das referências cruzadas passam a usar os scripts do repositório central, no lugar das cópias do livro (tarefa #272).
@@ -37,6 +36,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Os capítulos 7 e 19 trocam a motivação do `dynamic`, que as fontes citadas não afirmavam, pelos cenários que a equipe apontou antes do lançamento; o nome por extenso do COM ganha fonte, e a definição de COM no glossário muda junto (tarefa #281).
 - Achados da leitura do livro inteiro: a data da primeira parte da série de Lippert é a mesma em todo o livro, as remissões entre capítulos levam ao que o capítulo citado conta, a expressão `switch` é explicada antes de ser usada, e cada termo tem uma só tradução (tarefa #273).
 - Os links do PDF (sumário, referências, citações e endereços) saem na cor roxa (tarefa #260).
 - Os marcadores do PDF mostram o título inteiro: três exemplos perdiam o número da tabela ou da figura (tarefa #259).

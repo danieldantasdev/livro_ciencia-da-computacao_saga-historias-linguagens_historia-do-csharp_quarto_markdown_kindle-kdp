@@ -108,7 +108,7 @@ Tabelas que saem, por serem redesenhadas por uma figura: `tbl-linha` (cap. 2), `
 
 **Opcional:** `dynamic-compilacao-e-execucao` (fluxo: o compilador não confere, a resolução fica para a execução, o `dynamic` vira `object`, o erro só aparece em execução; `[@msl-tipo-dynamic]`, `[@msl-tipos-referencia]`). É a ideia mais curta do capítulo.
 
-**Não fazer:** linha do tempo (`tbl-linha-csharp4`, três linhas; a data de Lippert vem de blog), motivação, argumentos nomeados e opcionais, as partes da série de Lippert e "o que o `dynamic` mudou na identidade" (leitura do livro).
+**Não fazer:** linha do tempo (`tbl-linha-csharp4`, três linhas; a data de Lippert vem de blog), os cenários da ligação dinâmica, argumentos nomeados e opcionais, as partes da série de Lippert e "o que o `dynamic` mudou na identidade" (leitura do livro).
 
 ## Capítulo 8. C# 5.0
 
