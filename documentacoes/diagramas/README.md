@@ -14,4 +14,4 @@ Os diagramas de arquitetura do repositório do livro, em Mermaid, por tipo de pa
 | Publicação | Processo | [do-epub-ao-painel-da-kdp](processos/do-epub-ao-painel-da-kdp.md) | Que passos levam o EPUB do repositório até o livro à venda na Amazon KDP, e quais são do Daniel? | 2026-12-27 |
 | Publicação | Sequência | [publicar-depois-do-merge](sequencias/publicar-depois-do-merge.md) | O que acontece, e em que ordem, depois de um merge na `main` do livro? | 2026-12-22 |
 | Publicação | Linha do tempo | [milestones-e-versoes](linhas-do-tempo/milestones-e-versoes.md) | Que versões de cada livro já saíram, e quais milestones vêm depois? | 2026-12-23 |
-| Publicação | Processo | [verificacao-semanal-de-links](processos/verificacao-semanal-de-links.md) | O que acontece quando um link do `referencias.bib` quebra? | 2026-12-22 |
+| Publicação | Processo | [verificacao-semanal-de-links](processos/verificacao-semanal-de-links.md) | O que acontece quando um link do `referencias.bib` quebra? | 2026-12-27 |
