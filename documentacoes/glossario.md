@@ -83,7 +83,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | `dynamic` | Tipo estático do C# 4.0 cujas operações não são conferidas pelo compilador e se resolvem na execução | tipo dinâmico |
 | variância | Regra sobre quando um tipo genérico construído com um tipo pode ser usado no lugar de outro construído com um tipo relacionado | *variance* |
 | covariância e contravariância | Os dois sentidos da variância: preservar ou inverter a relação entre os tipos; no C# 4.0, marcadas com `out` e `in` | covariante e contravariante (adjetivos) |
-| COM | Sigla de *Component Object Model* (modelo de objetos componentes), sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que interagem; sigla COM depois da primeira ocorrência | modelo de objetos de componentes |
+| COM | Sigla de *Component Object Model* (modelo de objetos componentes), sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que podem interagir; sigla COM depois da primeira ocorrência | modelo de objetos de componentes |
 | DLR | Sigla de *Dynamic Language Runtime* (ambiente de execução de linguagens dinâmicas); só em remissão ao volume [a verificar] | |
 | método assíncrono | Método marcado com `async`, que pode usar `await` e devolve em geral `Task` ou `Task<TResult>` | método async |
 | máquina de estados | Estrutura que o compilador gera para o método assíncrono, com o estado de cada `await` e os locais do método | *state machine* |

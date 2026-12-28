@@ -129,7 +129,7 @@ Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos
 - Páginas: ~25. Cronograma: 22/03/2027 a 26/03/2027.
 - Arquivo: `codigos-fontes/capitulos/07-csharp-4.qmd`
 - Objetivos de aprendizagem:
-  - Explicar `dynamic` e a motivação (interoperabilidade com COM e linguagens dinâmicas).
+  - Explicar `dynamic` e os cenários que ele atende (COM, linguagens dinâmicas e reflexão).
   - Mostrar argumentos nomeados e opcionais e a variância em generics, com exemplos.
   - Discutir o que `dynamic` mudou na identidade estática da linguagem.
 - Fontes a pesquisar: Notas de versão do C# 4.0, especificação, artigos de Mads Torgersen e Eric Lippert sobre variância e `dynamic`.

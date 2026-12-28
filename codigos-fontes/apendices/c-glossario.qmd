@@ -61,7 +61,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   Ambiente de execução do .NET. Este livro não detalha o CLR, que fica para o volume [a verificar]
 
 **COM**
-:   Sigla de *Component Object Model* (modelo de objetos componentes), sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que interagem
+:   Sigla de *Component Object Model* (modelo de objetos componentes), sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que podem interagir
 
 **construtor primário**
 :   Parâmetros do construtor declarados na própria declaração do tipo, do C# 12 (nos registros desde o C# 9)
