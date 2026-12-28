@@ -6,7 +6,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | --- | --- | --- |
 | C# | A linguagem de programação do livro. Grafia sempre `C#` (nunca "C Sharp" nem "CSharp" no texto; em nome de arquivo e código, `csharp`) | C Sharp, CSharp, C-Sharp |
 | *COOL* (linguagem orientada a objetos tipo C) | Nome de projeto da linguagem antes de se chamar C#. Grafia `COOL`, em itálico na primeira ocorrência, com a tradução. Segundo Hejlsberg (entrevista de 2009), expande-se *C-style Object Oriented Language*; a data do nome a verificar | Cool, C-O-O-L |
-| .NET | A plataforma, assunto do volume 28, *A História do .NET*. Aqui só entra em remissão para o volume 28. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual | DotNet, dot net |
+| .NET | A plataforma, assunto de *A História do .NET*, volume 28 da saga *Histórias dos Ambientes de Execução*. Aqui só entra em remissão para o volume 28. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual | DotNet, dot net |
 | CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) | Ambiente de execução do .NET. Só remissão ao volume 28; este livro não detalha o CLR | ambiente de execução comum de linguagens, máquina virtual do .NET (sem explicar a diferença) |
 | Roslyn | O compilador do C# (e do Visual Basic) escrito em C#, aberto como plataforma de serviços de compilador. Detalhado no capítulo 9 | compilador novo, compilador nativo |
 | *LDM* (*Language Design Meeting*, reunião de design da linguagem) | Reunião da equipe de design do C#; as notas ficam públicas no `csharplang`. Sigla LDM depois da primeira ocorrência | reunião de design (sem a sigla) |

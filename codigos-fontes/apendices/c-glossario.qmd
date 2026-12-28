@@ -220,7 +220,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   Declaração `namespace X;` sem chaves, que vale para o arquivo inteiro, do C# 10
 
 **.NET**
-:   A plataforma, que fica para o volume 28, *A História do .NET*. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual
+:   A plataforma, que fica para *A História do .NET*, volume 28 da saga *Histórias dos Ambientes de Execução*. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual
 
 **_.NET Foundation_ (fundação .NET)**
 :   Organização independente anunciada em 3 de abril de 2014 para estimular o desenvolvimento aberto das tecnologias de código aberto do .NET, segundo a postagem de Somasegar
