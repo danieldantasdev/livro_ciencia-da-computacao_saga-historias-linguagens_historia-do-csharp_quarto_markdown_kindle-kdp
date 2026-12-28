@@ -22,7 +22,7 @@ A equipe original de design e a divisão de trabalho de 2003 estão no capítulo
 
 A retrospectiva do primeiro ano de código aberto do Roslyn, de 6 de abril de 2015, diz que Hejlsberg tornou público o código, ao vivo, no palco, em 3 de abril de 2014 [@green-2015-roslyn-ano-aberto].
 
-Mads Torgersen aparece com dois cargos, em datas diferentes. A entrevista publicada em 19 de maio de 2016 por Tim Anderson, do *The Register*, o apresenta como *Program Manager* (gerente de programa) da linguagem C# [@register-2016-torgersen-campbell]. No blog do .NET, ele assina a postagem sobre o C# 7.0, de 24 de agosto de 2016, e a que anuncia o C# 11, de 8 de novembro de 2022, e o perfil dele, em dezembro de 2026, traz *C# Lead Designer* (projetista-chefe do C#) [@torgersen-2016-csharp7-previa; @torgersen-2022-csharp-11]. As páginas não dizem quando ele passou de um cargo ao outro.
+Mads Torgersen aparece com dois cargos, em datas diferentes. A entrevista de Tim Anderson, publicada em 19 de maio de 2016 no *The Register*, o apresenta como *Program Manager* (gerente de programa) da linguagem C# [@register-2016-torgersen-campbell]. No blog do .NET, ele assina a postagem sobre o C# 7.0, de 24 de agosto de 2016, e a que anuncia o C# 11, de 8 de novembro de 2022, e o perfil dele, em dezembro de 2026, traz *C# Lead Designer* (projetista-chefe do C#) [@torgersen-2016-csharp7-previa; @torgersen-2022-csharp-11]. As páginas não dizem quando ele passou de um cargo ao outro.
 
 Kathleen Dollard assina a postagem sobre o C# 10, de 8 de novembro de 2021, e a sobre a prévia do C# 13, de 9 de julho de 2024; o perfil traz *Principal Program Manager* (gerente de programa principal) [@dollard-2021-csharp-10; @dollard-2024-csharp-13-previa].
 
@@ -35,7 +35,7 @@ A @tbl-pessoas reúne os papéis, com a data em que a fonte os dá.
 | Pessoa | Papel dado pela fonte | Data | Fonte |
 | --- | --- | --- | --- |
 | Anders Hejlsberg | Faz o código do Roslyn público, no palco | 3 abr. 2014 (fato; a retrospectiva é de 6 abr. 2015) | [@green-2015-roslyn-ano-aberto] |
-| Mads Torgersen | Program Manager da linguagem C# | 19 maio 2016 | [@register-2016-torgersen-campbell] |
+| Mads Torgersen | Program Manager da linguagem C# | 19 maio 2016 (publicação) | [@register-2016-torgersen-campbell] |
 | Mads Torgersen | C# Lead Designer | perfil em dez. 2026 | [@torgersen-2016-csharp7-previa; @torgersen-2022-csharp-11] |
 | Kathleen Dollard | Principal Program Manager | perfil em dez. 2026 | [@dollard-2021-csharp-10; @dollard-2024-csharp-13-previa] |
 | Stephen Toub | Distinguished Engineer | perfil em dez. 2026 | [@toub-2023-async] |
