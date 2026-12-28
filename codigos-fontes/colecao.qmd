@@ -1,0 +1,17 @@
+# A coleção deste livro {.unnumbered}
+
+- **Coleção:** O sistema e as linguagens
+- **Saga:** Histórias das Linguagens de Programação
+- **Volume:** C#
+
+Cada livro conta a história de um assunto. Os livros de um mesmo tema formam uma saga, e as sagas próximas formam uma coleção. Cada livro pode ser lido sozinho.
+
+## As sagas da coleção {.unnumbered .unlisted}
+
+Esta era a lista em dezembro de 2026; ter o nome nela não quer dizer que a saga já tivesse livro publicado.
+
+- Histórias dos Sistemas Operacionais
+- Histórias dos Sistemas de Arquivos
+- Histórias das Linguagens de Programação
+- Histórias dos Compiladores
+- Histórias dos Ambientes de Execução

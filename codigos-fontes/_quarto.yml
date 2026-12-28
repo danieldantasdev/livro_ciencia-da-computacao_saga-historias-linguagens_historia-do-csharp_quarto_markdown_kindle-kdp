@@ -19,6 +19,7 @@ book:
   author: "Daniel Dantas"
   chapters:
     - index.qmd
+    - colecao.qmd
     - agradecimentos.qmd
     - sobre-o-autor.qmd
     - part: "Parte I · Antes do C\\#"
