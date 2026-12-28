@@ -6,7 +6,7 @@
 
 > Alterado pelo [ADR004](ADR004-tres-sagas.md): a linha do alto traz só a categoria, sem "Biblioteca de Computação"; o número do volume passa para a linha do autor, e o `modelo.svg` deixa de ser igual ao do livro do .NET até ele receber a mesma mudança.
 >
-> Alterado pelo [ADR005](ADR005-colecao-saga-e-volume.md): a linha do alto dá lugar à faixa da coleção, e o número do volume sai da capa até ser definido. A arte e as cores continuam as daqui. O `_quarto.yml` passa a prolongar a faixa da coleção até a borda da página no PDF.
+> Alterado pelo [ADR005](ADR005-colecao-saga-e-volume.md): a linha do alto dá lugar à faixa da coleção, e o número do volume, 94, fica à direita do nome do autor. A arte e as cores continuam as daqui. O `_quarto.yml` passa a prolongar a faixa da coleção até a borda da página no PDF.
 
 ## Contexto
 

@@ -58,7 +58,7 @@ Em 2001, antes do C# 2.0, Andrew Kennedy e Don Syme, da Microsoft Research, publ
 
 Na entrevista de 2003 que o capítulo [-@sec-projeto-cool] conta, Hejlsberg dá a Syme e a Kennedy o crédito principal pelos genéricos [@artima-2003-processo]. Ainda assim, as fontes do capítulo não dizem que esse artigo originou o recurso do C# 2.0, e o livro não afirma isso.
 
-O que mudou no CLR por causa dos genéricos fica para o volume [a verificar], *A História do .NET*. Aqui interessa a linguagem.
+O que mudou no CLR por causa dos genéricos fica para *A História do .NET*, volume 28 da saga *Histórias dos Ambientes de Execução*. Aqui interessa a linguagem.
 
 ### Iteradores
 

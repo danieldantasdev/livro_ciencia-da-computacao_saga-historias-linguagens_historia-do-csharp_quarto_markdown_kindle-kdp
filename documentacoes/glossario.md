@@ -6,8 +6,8 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | --- | --- | --- |
 | C# | A linguagem de programação do livro. Grafia sempre `C#` (nunca "C Sharp" nem "CSharp" no texto; em nome de arquivo e código, `csharp`) | C Sharp, CSharp, C-Sharp |
 | *COOL* (linguagem orientada a objetos tipo C) | Nome de projeto da linguagem antes de se chamar C#. Grafia `COOL`, em itálico na primeira ocorrência, com a tradução. Segundo Hejlsberg (entrevista de 2009), expande-se *C-style Object Oriented Language*; a data do nome a verificar | Cool, C-O-O-L |
-| .NET | A plataforma, assunto do volume [a verificar]. Aqui só entra em remissão para o volume [a verificar]. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual | DotNet, dot net |
-| CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) | Ambiente de execução do .NET. Só remissão ao volume [a verificar]; este livro não detalha o CLR | ambiente de execução comum de linguagens, máquina virtual do .NET (sem explicar a diferença) |
+| .NET | A plataforma, assunto de *A História do .NET*, volume 28 da saga *Histórias dos Ambientes de Execução*. Aqui só entra em remissão para o volume 28. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual | DotNet, dot net |
+| CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) | Ambiente de execução do .NET. Só remissão ao volume 28; este livro não detalha o CLR | ambiente de execução comum de linguagens, máquina virtual do .NET (sem explicar a diferença) |
 | Roslyn | O compilador do C# (e do Visual Basic) escrito em C#, aberto como plataforma de serviços de compilador. Detalhado no capítulo 9 | compilador novo, compilador nativo |
 | *LDM* (*Language Design Meeting*, reunião de design da linguagem) | Reunião da equipe de design do C#; as notas ficam públicas no `csharplang`. Sigla LDM depois da primeira ocorrência | reunião de design (sem a sigla) |
 | `csharplang` | O repositório dotnet/csharplang, onde ficam propostas e notas do LDM. Sempre em código | repo do C# |
@@ -84,7 +84,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | variância | Regra sobre quando um tipo genérico construído com um tipo pode ser usado no lugar de outro construído com um tipo relacionado | *variance* |
 | covariância e contravariância | Os dois sentidos da variância: preservar ou inverter a relação entre os tipos; no C# 4.0, marcadas com `out` e `in` | covariante e contravariante (adjetivos) |
 | COM | Sigla de *Component Object Model* (modelo de objetos componentes), sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que podem interagir; sigla COM depois da primeira ocorrência | modelo de objetos de componentes |
-| DLR | Sigla de *Dynamic Language Runtime* (ambiente de execução de linguagens dinâmicas); só em remissão ao volume [a verificar] | |
+| DLR | Sigla de *Dynamic Language Runtime* (ambiente de execução de linguagens dinâmicas); só em remissão ao volume 28 | |
 | método assíncrono | Método marcado com `async`, que pode usar `await` e devolve em geral `Task` ou `Task<TResult>` | método async |
 | máquina de estados | Estrutura que o compilador gera para o método assíncrono, com o estado de cada `await` e os locais do método | *state machine* |
 | contexto de sincronização | Objeto (`SynchronizationContext`) que decide em que linha de execução o código continua depois de um `await` | *sync context* |
@@ -105,6 +105,6 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | CLI (*Common Language Infrastructure*, infraestrutura comum de linguagens) | Especificação do formato dos programas compilados e do ambiente que os executa, padronizada pelo ECMA-335. Só essa ideia leva a sigla; o comando `dotnet` é "interface de linha de comando" | CLI (para a interface de linha de comando) |
 | fonte consultada | A fonte que o livro abriu e conferiu antes de citar; o texto dá a data da consulta ("consultada em"). A lacuna sai como "Nenhuma fonte do capítulo documenta X." ou "O capítulo não consultou X.". O livro não conta que leu a fonte | fonte lida, fontes lidas, não leu, não lido, não lida, não lidos, não lidas, foi lido em, foi lida em, foram lidos em, foram lidas em |
 | Figura | Imagem do miolo do livro (SVG e PNG, com legenda, fonte e texto alternativo), no estilo do ADR002; pode ser um diagrama, uma linha do tempo ou um gráfico de barras. Grafia: figura | diagrama de arquitetura (esse é o de `documentacoes/diagramas/`) |
-| Faixa da saga | A linha da capa com o nome da saga, entre o bloco de código e o nome do autor; o número do volume, quando for definido (tarefa #269), fica na linha do autor. Grafia: faixa da saga. | "cabeçalho da capa" |
+| Faixa da saga | A linha da capa com o nome da saga, entre o bloco de código e o nome do autor; o número do volume fica na linha do autor. Grafia: faixa da saga. | "cabeçalho da capa" |
 | Faixa da coleção | A faixa colorida no alto da capa, de ponta a ponta, com a palavra "COLEÇÃO" à esquerda e o nome dela à direita. Grafia: faixa da coleção. | "linha do topo" |
-| Cor do volume | O tom de destaque que cada volume usa na capa (fundo da faixa da coleção, filetes, trechos de código em destaque e faixa da saga), próprio de cada livro; no volume [a verificar], o lilás `#B794F6`. Grafia: cor do volume. | "cor da série", "tema" |
+| Cor do volume | O tom de destaque que cada volume usa na capa (fundo da faixa da coleção, filetes, trechos de código em destaque e faixa da saga), próprio de cada livro; no volume 94, o lilás `#B794F6`. Grafia: cor do volume. | "cor da série", "tema" |
