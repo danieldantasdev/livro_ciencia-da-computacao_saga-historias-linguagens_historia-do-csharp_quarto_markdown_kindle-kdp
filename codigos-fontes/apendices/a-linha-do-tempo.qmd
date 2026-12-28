@@ -38,7 +38,7 @@ As tabelas são divididas por período, e dentro de cada uma as linhas seguem a 
 | 11 jul. 2000 | *Professional Developers Conference* (PDC) em Orlando, prevista no comunicado para detalhes e versão preliminar | [-@sec-projeto-cool] | [@ms-2000-anuncio-csharp] |
 | set. 2000 | A Ecma forma os grupos TG2, do C#, e TG3, da CLI (*Common Language Infrastructure*, infraestrutura comum de linguagens) | [-@sec-projeto-cool] e [-@sec-csharp-1] | [@msl-especificacao-introducao] |
 | dez. 2000 | Saem os documentos do .NET, segundo Icaza | [-@sec-pessoas-comunidade] | [@icaza-2003-inicio-mono] |
-| 2001 | Kennedy e Syme publicam o desenho de genéricos para o CLR (*Common Language Runtime*, ambiente de execução comum de linguagens) | [-@sec-csharp-2] | [@kennedy-syme-2001] |
+| 2001 | Kennedy e Syme publicam o desenho de genéricos para o CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) | [-@sec-csharp-2] | [@kennedy-syme-2001] |
 | 23 jan. 2001 | A Microsoft e a Sun encerram por acordo a disputa sobre a licença do Java | [-@sec-mundo-antes] | [@ms-2001-acordo-sun] |
 | 19 jul. 2001 | Lançamento oficial do Mono, segundo Icaza | [-@sec-pessoas-comunidade] | [@icaza-2003-inicio-mono] |
 | dez. 2001 | A Ecma publica a 1ª edição do ECMA-334 | [-@sec-csharp-1] | [@ecma-334-pagina; @msl-padroes-ecma] |

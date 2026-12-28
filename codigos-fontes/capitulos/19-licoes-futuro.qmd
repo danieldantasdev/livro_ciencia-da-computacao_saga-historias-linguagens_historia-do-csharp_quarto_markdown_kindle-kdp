@@ -42,7 +42,7 @@ Na mesma entrevista, Torgersen disse que a equipe praticamente abriu o código d
 
 ### Quarta lição: uma premissa de design pode envelhecer
 
-O episódio está no capítulo [-@sec-csharp-4]. A documentação da Microsoft Learn apresenta o `dynamic` como um tipo estático cujos objetos contornam a verificação estática, e parte da motivação foi o acesso ao COM (*Component Object Model*, modelo de objetos de componentes) e ao Office [@msl-tipo-dynamic; @msl-interop-office].
+O episódio está no capítulo [-@sec-csharp-4]. A documentação da Microsoft Learn apresenta o `dynamic` como um tipo estático cujos objetos contornam a verificação estática, e parte da motivação foi o acesso ao COM (*Component Object Model*, modelo de objetos componentes) e ao Office [@msl-tipo-dynamic; @msl-interop-office].
 
 Em 2016, Torgersen disse que o `dynamic` foi o último recurso desenhado ainda sob a premissa de que os computadores do ano seguinte seriam maiores. Disse também que, por ser um recurso pesado, ficou menos útil do que poderia ter sido, porque pouco depois a revolução dos dispositivos móveis fez os aparelhos ficarem menores [@register-2016-torgersen-campbell]. Ele resumiu que não se prevê o futuro certo todas as vezes. É a avaliação de quem desenhou, sobre um recurso da própria equipe, e não uma medição de uso. A leitura do livro é que a lição é a humildade de datar a premissa junto com a decisão.
 
