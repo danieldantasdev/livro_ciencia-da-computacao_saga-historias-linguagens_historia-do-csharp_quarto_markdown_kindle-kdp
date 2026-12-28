@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** fluxo de trabalho
 - **Descreve:** o GitHub Project 20, `.github/workflows/`, `documentacoes/publicacao-kdp.md`
-- **Última conferência:** 2026-12-22
+- **Última conferência:** 2026-12-27
 
 ```mermaid
 flowchart TD
