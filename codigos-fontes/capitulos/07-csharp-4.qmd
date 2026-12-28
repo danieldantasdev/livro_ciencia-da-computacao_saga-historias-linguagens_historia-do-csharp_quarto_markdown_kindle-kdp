@@ -18,9 +18,11 @@ A mesma página faz um julgamento: nenhum desses recursos muda o paradigma da li
 
 ### Os cenários: COM e Office, linguagens dinâmicas e reflexão
 
-Antes do lançamento do C# 4.0, uma postagem no blog de Charlie Calvert, no site da Microsoft, assinada por ele, então gerente de programa da comunidade do C#, e por Mads Torgersen, então gerente de programa da equipe do C#, apresentou o plano da equipe para a ligação dinâmica, que o texto chama de *dynamic lookup* (busca dinâmica de nomes) [@calvert-torgersen-2008-dynamic-lookup]. A postagem aponta três cenários principais: a automação do Office e outros casos de interoperabilidade com o COM, o uso de tipos escritos em linguagens dinâmicas e um uso mais fácil da reflexão [@calvert-torgersen-2008-dynamic-lookup].
+Antes do lançamento do C# 4.0, Charlie Calvert e Mads Torgersen publicaram, no blog de Calvert, no site da Microsoft, o plano da equipe para a ligação dinâmica [@calvert-torgersen-2008-dynamic-lookup]. Calvert era então gerente de programa da comunidade do C#, e Torgersen, gerente de programa sênior da equipe da linguagem [@calvert-torgersen-2008-dynamic-lookup].
 
-A página marca a última atualização em 25 de janeiro de 2008. A sintaxe mostrada ali era provisória, com `dynamic` marcando um bloco de código, e não um tipo [@calvert-torgersen-2008-dynamic-lookup]. O COM (*Component Object Model*, modelo de objetos componentes), do primeiro cenário, é, segundo a Microsoft Learn, um sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que podem interagir entre si [@msl-com].
+A postagem chama o recurso de *dynamic lookup* (busca dinâmica de nomes) e aponta três cenários principais: a automação do Office e outros casos de interoperabilidade com o COM, o uso de tipos escritos em linguagens dinâmicas e um uso mais fácil da reflexão [@calvert-torgersen-2008-dynamic-lookup]. A página marca a última atualização em 25 de janeiro de 2008. A sintaxe mostrada ali era provisória, com `dynamic` marcando um bloco de código, e não um tipo [@calvert-torgersen-2008-dynamic-lookup].
+
+O COM (*Component Object Model*, modelo de objetos componentes), citado no primeiro cenário, é, segundo a Microsoft Learn, um sistema orientado a objetos, distribuído e independente de plataforma para criar componentes binários de software que podem interagir entre si [@msl-com].
 
 A página da Learn sobre o acesso a objetos do Office, que usa a interoperabilidade com o COM, diz que o C# tem recursos que simplificam esse acesso: argumentos nomeados e opcionais, o tipo `dynamic` e a passagem de valores diretamente a parâmetros `ref` de métodos do COM [@msl-interop-office]. A página sobre argumentos nomeados e opcionais diz que eles facilitam muito as chamadas a interfaces do COM [@msl-argumentos-nomeados]. A página sobre o tipo `dynamic` acrescenta que o programador não precisa saber se o valor vem do COM, do IronPython, do DOM (*Document Object Model*, modelo de objetos do documento) do HTML (*HyperText Markup Language*, linguagem de marcação de hipertexto) ou de reflexão [@msl-tipo-dynamic].
 
@@ -219,7 +221,7 @@ Resposta: as fontes dizem que o `dynamic` é um tipo estático cujos objetos con
 
 1. A saída é a das nove linhas mostradas no capítulo.
 2. Ligação dinâmica, argumentos nomeados e opcionais, covariância e contravariância genéricas e tipos de interoperabilidade embutidos [@msl-historia-csharp].
-3. Dois quaisquer destes três: a interoperabilidade com o COM, como na automação do Office, o uso de tipos escritos em linguagens dinâmicas e a reflexão [@calvert-torgersen-2008-dynamic-lookup].
+3. Dois quaisquer destes três: a interoperabilidade com o COM, como na automação do Office; o uso de tipos escritos em linguagens dinâmicas; e a reflexão [@calvert-torgersen-2008-dynamic-lookup].
 4. `Pedido.Descrever(quantidade: 2, produto: "régua")` imprime `régua x2 em BRL`; a moeda usa o valor padrão [@msl-argumentos-nomeados].
 5. Por exemplo: os parâmetros opcionais ficam no fim da lista; o valor padrão tem de ser uma constante, `new` de um tipo de valor ou `default`; não há lacunas com vírgulas na chamada [@msl-argumentos-nomeados].
 6. O compilador não confere a chamada e o código compila; o erro aparece só na execução [@msl-tipo-dynamic].
