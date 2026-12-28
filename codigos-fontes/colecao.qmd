@@ -2,7 +2,7 @@
 
 - **Coleção:** O sistema e as linguagens
 - **Saga:** Histórias das Linguagens de Programação
-- **Volume:** C#
+- **Volume:** 94 (C#)
 
 Cada livro conta a história de um assunto. Os livros de um mesmo tema formam uma saga, e as sagas próximas formam uma coleção. Cada livro pode ser lido sozinho.
 

@@ -11,7 +11,7 @@ flowchart TD
     ci["<b>CI do livro</b><br/>livro.yml, jobs testes e termos<br/>O job testes usa o SDK do .NET 10; o job termos roda os scripts de conferência"]
 
     subgraph central["Repositório central"]
-        modelo["<b>Modelo de testes</b><br/>modelo-testes-livro.yml@v2<br/>Jobs: unitários, integração, arquitetura e diagramas"]
+        modelo["<b>Modelo de testes</b><br/>modelo-testes-livro.yml@v2<br/>Jobs: unitários, integração, arquitetura, conferências e diagramas"]
         regras["<b>Regras de arquitetura</b><br/>regra-01 a regra-09, em sh"]
     end
 
