@@ -16,13 +16,13 @@ A página de histórico de versões da Microsoft Learn dá o C# 6.0 como lançad
 
 Segundo a documentação do SDK (*software development kit*, kit de desenvolvimento de software) do Roslyn, os compiladores constroem um modelo detalhado do código, e o SDK dá acesso a esse modelo. A missão das APIs do Roslyn, nessa página, é abrir a caixa-preta, e com isso o compilador vira uma plataforma, com APIs para tarefas ligadas ao código [@msl-roslyn-sdk].
 
-Uma postagem de blog arquivada sobre a visão prévia do Roslyn (a página não traz data; ver a próxima seção) usa a mesma imagem de caixa-preta: os compiladores gerenciados eram, historicamente, "opaque boxes" [@somasegar-roslyn-ctp]. Outra postagem da época apresenta o Roslyn como um conjunto de APIs de análise de código que a equipe passava a expor aos desenvolvedores [@lippert-roslyn-preview].
+Uma postagem de blog arquivada sobre a visão prévia do Roslyn (a página não informa a data de publicação; ver a próxima seção) usa a mesma imagem de caixa-preta: os compiladores gerenciados eram, historicamente, "opaque boxes" [@somasegar-roslyn-ctp]. Outra postagem da época apresenta o Roslyn como um conjunto de APIs de análise de código que a equipe passava a expor aos desenvolvedores [@lippert-roslyn-preview].
 
 Segundo a postagem de Somasegar, os compiladores de então eram implementados em C++ nativo [@somasegar-roslyn-ctp]. A de Lippert diz que a infraestrutura existente, em C++ não gerenciado, não atenderia às necessidades da equipe [@lippert-roslyn-preview]. Nenhuma fonte do capítulo diz como o Visual Studio consultava o compilador anterior.
 
 ### A visão prévia de 2011
 
-As duas páginas que registram a visão prévia não trazem autor nem data. O endereço de uma indica o blog de S. Somasegar, e o da outra, o de Eric Lippert; os comentários mais antigos são de outubro de 2011, e os da segunda página começam em 19 de outubro.
+As duas páginas que registram a visão prévia não trazem o autor nem informam a data de publicação; a última atualização que marcam é de 19 de outubro de 2011. O endereço de uma indica o blog de S. Somasegar, e o da outra, o de Eric Lippert; os comentários mais antigos são de outubro de 2011, e os da segunda página começam em 19 de outubro.
 
 A visão prévia se chamou CTP (*Community Technology Preview*, visão prévia da comunidade). A primeira página diz que o Roslyn permite usar os compiladores do C# e do Visual Basic como serviço, com o compilador do C# reescrito em C# e o do Visual Basic em Visual Basic. Diz também que o CTP aceitava só um subconjunto de cada linguagem e que o trabalho se voltava para uma versão posterior ao Visual Studio 11 [@somasegar-roslyn-ctp].
 
@@ -178,7 +178,7 @@ As três primeiras linhas usam a sintaxe: a raiz, os métodos e o aviso, com o n
 
 A página de histórico lista os recursos do C# 6.0: importações estáticas, filtros de exceção, inicializadores de propriedades automáticas, membros com corpo de expressão, o operador de propagação de `null`, a interpolação de cadeias de caracteres e o `nameof`, além de inicializadores de índice, `await` em blocos `catch` e `finally` e valores padrão para propriedades somente de leitura. Segundo ela, o padrão que une os recursos é eliminar código repetitivo, para o texto ficar mais curto e legível [@msl-historia-csharp].
 
-Mads Torgersen declarou o objetivo de design em uma postagem de 2014 ou anterior: melhorar cenários simples do dia a dia, sem acrescentar muita bagagem conceitual. A página não traz a data, e os comentários mais antigos são de 20 de novembro de 2014. Ela descreve a visão prévia do Visual Studio 2015 e avisa que alguns desenhos mudaram depois [@csharpfaq-csharp6]. Por isso, para a lista de recursos, o livro usa a página de histórico.
+Mads Torgersen declarou o objetivo de design em uma postagem de 2014 ou anterior: melhorar cenários simples do dia a dia, sem acrescentar muita bagagem conceitual. A página não informa a data de publicação, só a da última atualização, 20 de novembro de 2014, e os comentários mais antigos são do mesmo dia. Ela descreve a visão prévia do Visual Studio 2015 e avisa que alguns desenhos mudaram depois [@csharpfaq-csharp6]. Por isso, para a lista de recursos, o livro usa a página de histórico.
 
 A @tbl-recursos-csharp6 mostra onde cada recurso aparece no programa abaixo e onde a documentação o descreve.
 
@@ -291,7 +291,7 @@ A página de histórico diz que a versão 6.0 saiu com o Roslyn [@msl-historia-c
 
 ### Linha do tempo do capítulo
 
-A @fig-linha-do-tempo-do-roslyn reúne os marcos. As datas de outubro de 2011 e de novembro de 2014 são as dos comentários mais antigos, porque as páginas não trazem a data de publicação.
+A @fig-linha-do-tempo-do-roslyn reúne os marcos. As datas de outubro de 2011 e de novembro de 2014 são as dos comentários mais antigos, porque as páginas não informam a data de publicação, só a da última atualização.
 
 ![Marcos do Roslyn e do C# 6.0, em ordem de data e sem escala entre os marcos; as datas com "até" são as dos comentários mais antigos. Fonte: elaborada a partir de [@somasegar-roslyn-ctp; @lippert-roslyn-preview] (a visão prévia), [@green-2015-roslyn-ano-aberto] (o código aberto e a retrospectiva), [@dotnet-2014-proxima-geracao] (a postagem de 3 de abril de 2014), [@csharpfaq-csharp6] (a postagem de Torgersen) e [@msl-historia-csharp] (o C# 6.0).](../figuras/linha-do-tempo-do-roslyn.png){#fig-linha-do-tempo-do-roslyn width=70% fig-alt="Linha do tempo vertical com seis marcos, em ordem de data e sem escala: até outubro de 2011, visão prévia (CTP) do Roslyn; 3 de abril de 2014, Hejlsberg abre o código do Roslyn; 3 de abril de 2014, postagem The Next Generation of .NET; até novembro de 2014, postagem de Torgersen sobre o C# 6.0; 6 de abril de 2015, retrospectiva do primeiro ano de código aberto; julho de 2015, C# 6.0, com o Visual Studio 2015."}
 
