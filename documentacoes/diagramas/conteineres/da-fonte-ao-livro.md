@@ -3,7 +3,7 @@
 - **Pergunta que responde:** que peças de `codigos-fontes/` viram o EPUB e o PDF, e quais ficam de fora do livro?
 - **Tipo:** contêineres
 - **Assunto:** geração do livro
-- **Descreve:** `codigos-fontes/_quarto.yml`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/codigo/`, `codigos-fontes/referencias.bib`, `codigos-fontes/templates/`, `codigos-fontes/capa/`, `codigos-fontes/scripts/`, `codigos-fontes/index.qmd`, `codigos-fontes/agradecimentos.qmd`, `codigos-fontes/sobre-o-autor.qmd`, `codigos-fontes/referencias.qmd`
+- **Descreve:** `codigos-fontes/_quarto.yml`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/codigo/`, `codigos-fontes/referencias.bib`, `codigos-fontes/templates/`, `codigos-fontes/capa/`, `codigos-fontes/scripts/`, `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/agradecimentos.qmd`, `codigos-fontes/sobre-o-autor.qmd`, `codigos-fontes/referencias.qmd`
 - **Última conferência:** 2026-12-28
 
 ```mermaid
@@ -11,7 +11,7 @@ flowchart TD
     subgraph fonte["codigos-fontes"]
         exemplos["<b>Exemplos de código</b><br/>codigo/<br/>32 pastas: 28 projetos .NET e 4 em outras linguagens (capítulo 18); o EPUB não as inclui"]
         figuras["<b>Figuras</b><br/>figuras/<br/>32 figuras em SVG e PNG; o gerar-figura.sh do repositório central exporta o PNG"]
-        texto["<b>Texto</b><br/>capitulos/, apendices/ e .qmd da raiz<br/>19 capítulos, 4 apêndices, prefácio, agradecimentos, sobre o autor e referências"]
+        texto["<b>Texto</b><br/>capitulos/, apendices/ e .qmd da raiz<br/>19 capítulos, 4 apêndices, prefácio, página da coleção, agradecimentos, sobre o autor e referências"]
         refs["<b>Referências</b><br/>referencias.bib<br/>216 entradas, citadas com [@chave]"]
         estilo["<b>Estilo do EPUB</b><br/>templates/epub.css<br/>Roxo da saga em títulos, links e tabelas; figuras centralizadas"]
         filtro["<b>Filtro da referência</b><br/>templates/referencia-inteira.lua<br/>Junta a palavra e o número da referência num link só"]
