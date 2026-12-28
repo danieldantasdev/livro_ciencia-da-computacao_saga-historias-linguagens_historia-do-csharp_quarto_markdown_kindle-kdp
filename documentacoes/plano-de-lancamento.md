@@ -8,7 +8,7 @@ Decidido em 22/12/2026: não há pré-venda, o lançamento é direto, e este liv
 
 | Passo | Quem | Depende de |
 | --- | --- | --- |
-| Definir o número do volume e trocar a marca no livro e na capa | autor | #269 |
+| Definir o número do volume, trocar a marca no livro e pôr o número na capa | autor | #269 |
 | Leitura final do livro, também no Kindle Previewer | autor | #69 |
 | Preencher o painel com os textos do [publicacao-kdp.md](publicacao-kdp.md) | autor | #269; título e subtítulo, série e categorias a confirmar |
 | Marcar a declaração de IA, o KDP Select e o DRM no painel | autor | decididos em 20/12/2026: declarar texto, capa e figuras como gerados por IA, participar do KDP Select e usar DRM |

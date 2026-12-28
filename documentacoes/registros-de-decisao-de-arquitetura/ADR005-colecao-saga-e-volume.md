@@ -22,11 +22,14 @@ Os livros seguem a organização coleção › saga › volume. Os dois livros f
 | 21 | Histórias das Linguagens de Programação | o do C#, este |
 | 23 | Histórias dos Ambientes de Execução | o do .NET |
 
-O número do volume continua por definir: enquanto isso, o texto, a capa e o documento de publicação trazem "[a verificar]".
+O número do volume continua por definir: enquanto isso, o texto e o documento de publicação trazem "[a verificar]", e a capa sai sem número.
+
+A capa segue o desenho do repositório central, comum a todos os volumes: a coleção numa faixa colorida no alto, o título, a arte do livro, a saga e o autor. O Daniel escolheu em 28/12/2026 manter as cores do ADR003, índigo e lilás, entre três combinações (as outras eram verde e dourado). A arte continua a do ADR003 (tarefa #288).
 
 ## Consequências
 
 - O `CLAUDE.md`, o `README.md` e a descrição do repositório trazem a coleção.
-- A coleção na capa, no miolo e na ficha da KDP fica fora desta decisão e espera a [tarefa 336 do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/issues/336).
+- A coleção entra no miolo pela página da coleção (tarefa #289) e na capa pela faixa do alto (tarefa #288), como definiu a [tarefa 336 do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/issues/336). Na KDP, a série continua sendo a saga.
+- O `modelo.svg` passa a ser cópia do `modelo-da-capa.svg` do repositório central, e a linha "Ciência da Computação" sai da capa.
 - O repositório do livro do .NET mudou de nome, e os links daqui para ele foram trocados; o nome deste repositório não muda.
-- Continuam valendo as consequências do ADR004 sobre a capa e a pasta dela, o ADR001 e o ADR002, a hierarquia que começa em Ciência da Computação (sem "Biblioteca de Computação") e o número do volume definido antes da publicação (tarefa #69), porque a série da KDP pede um número inteiro.
+- Continuam valendo as consequências do ADR004 sobre a pasta da capa e o lugar do número do volume, na linha do autor, o ADR001 e o ADR002, a hierarquia que começa em Ciência da Computação (sem "Biblioteca de Computação") e o número do volume definido antes da publicação (tarefa #69), porque a série da KDP pede um número inteiro.

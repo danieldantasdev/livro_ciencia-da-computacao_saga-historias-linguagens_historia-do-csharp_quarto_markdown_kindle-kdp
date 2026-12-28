@@ -18,6 +18,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- A capa segue o desenho comum a todos os livros, com a coleção "O sistema e as linguagens" numa faixa no alto e sem o número do volume até ele ser definido; a arte e as cores não mudam (tarefa #288).
 - As siglas CLR e COM têm a mesma tradução em todo o livro, igual à do livro do .NET: "ambiente comum de execução de linguagens" e "modelo de objetos componentes" (tarefa #279).
 - O livro liga os capítulos que tratam do mesmo assunto (genéricos, operadores em interfaces e construtores primários), o apêndice A ganha os marcos da Ecma e da ISO, o capítulo 17 diz quando cada fonte dá o cargo de uma pessoa, porque o do blog do .NET vem do perfil atual do autor, e o capítulo 6 diz o que Erik Meijer escreveu sobre a base do LINQ (tarefa #276).
 - A geração das figuras e as conferências dos apêndices e das referências cruzadas passam a usar os scripts do repositório central, no lugar das cópias do livro (tarefa #272).

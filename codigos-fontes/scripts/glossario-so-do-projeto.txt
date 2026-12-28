@@ -2,4 +2,5 @@
 # Um termo por linha, como está na primeira coluna do glossário; linha com # é comentário.
 Figura
 Faixa da saga
+Faixa da coleção
 Cor do volume
