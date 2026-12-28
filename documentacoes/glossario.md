@@ -7,7 +7,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | C# | A linguagem de programação do livro. Grafia sempre `C#` (nunca "C Sharp" nem "CSharp" no texto; em nome de arquivo e código, `csharp`) | C Sharp, CSharp, C-Sharp |
 | *COOL* (linguagem orientada a objetos tipo C) | Nome de projeto da linguagem antes de se chamar C#. Grafia `COOL`, em itálico na primeira ocorrência, com a tradução. Segundo Hejlsberg (entrevista de 2009), expande-se *C-style Object Oriented Language*; a data do nome a verificar | Cool, C-O-O-L |
 | .NET | A plataforma, assunto do volume [a verificar]. Aqui só entra em remissão para o volume [a verificar]. Grafia `.NET`; `.NET Framework` e `.NET` (moderno) são nomes distintos e sempre se escreve qual | DotNet, dot net |
-| CLR (*Common Language Runtime*, ambiente de execução comum de linguagens) | Ambiente de execução do .NET. Só remissão ao volume [a verificar]; este livro não detalha o CLR | máquina virtual do .NET (sem explicar a diferença) |
+| CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) | Ambiente de execução do .NET. Só remissão ao volume [a verificar]; este livro não detalha o CLR | ambiente de execução comum de linguagens, máquina virtual do .NET (sem explicar a diferença) |
 | Roslyn | O compilador do C# (e do Visual Basic) escrito em C#, aberto como plataforma de serviços de compilador. Detalhado no capítulo 9 | compilador novo, compilador nativo |
 | *LDM* (*Language Design Meeting*, reunião de design da linguagem) | Reunião da equipe de design do C#; as notas ficam públicas no `csharplang`. Sigla LDM depois da primeira ocorrência | reunião de design (sem a sigla) |
 | `csharplang` | O repositório dotnet/csharplang, onde ficam propostas e notas do LDM. Sempre em código | repo do C# |
@@ -83,7 +83,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | `dynamic` | Tipo estático do C# 4.0 cujas operações não são conferidas pelo compilador e se resolvem na execução | tipo dinâmico |
 | variância | Regra sobre quando um tipo genérico construído com um tipo pode ser usado no lugar de outro construído com um tipo relacionado | *variance* |
 | covariância e contravariância | Os dois sentidos da variância: preservar ou inverter a relação entre os tipos; no C# 4.0, marcadas com `out` e `in` | covariante e contravariante (adjetivos) |
-| COM | Sigla de *Component Object Model* (modelo de objetos de componentes), tecnologia de componentes do Windows; sigla COM depois da primeira ocorrência | |
+| COM | Sigla de *Component Object Model* (modelo de objetos componentes), tecnologia de componentes do Windows; sigla COM depois da primeira ocorrência | modelo de objetos de componentes |
 | DLR | Sigla de *Dynamic Language Runtime* (ambiente de execução de linguagens dinâmicas); só em remissão ao volume [a verificar] | |
 | método assíncrono | Método marcado com `async`, que pode usar `await` e devolve em geral `Task` ou `Task<TResult>` | método async |
 | máquina de estados | Estrutura que o compilador gera para o método assíncrono, com o estado de cada `await` e os locais do método | *state machine* |
