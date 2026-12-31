@@ -8,6 +8,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Peças da capa do livro impresso em A5, com a lombada para 452 páginas (tarefa #293).
+- Contracapa na última página do PDF e do EPUB, inclusive o da KDP (tarefa #293).
 - Página da coleção, depois do prefácio: a coleção, a saga, o volume e as sagas da coleção (tarefa #289).
 - ADR005, que substitui o ADR004: os livros seguem a organização coleção › saga › volume, o do C# e o do .NET na coleção "O sistema e as linguagens", e o do .NET passa à saga Histórias dos Ambientes de Execução (tarefa #278).
 - Plano de lançamento (`documentacoes/plano-de-lancamento.md`): o que falta fazer antes, no dia e depois da publicação (tarefa #270).
@@ -19,7 +21,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - O livro passa a ter o número definitivo: é o volume 94 da saga Histórias das Linguagens de Programação, também na capa. As remissões ao livro do .NET citam o volume 28 da saga Histórias dos Ambientes de Execução (tarefa #269).
-- A capa segue o desenho comum a todos os livros, com a coleção "O sistema e as linguagens" numa faixa no alto; a arte e as cores não mudam (tarefa #288).
+- O livro passa a se chamar "A História do C#", com o subtítulo "Do projeto COOL ao código aberto", na capa, no miolo e nos dados da KDP (tarefa #293).
+- A capa passa ao desenho comum das sagas: fundo na cor da coleção, um dó sustenido na pauta e o selo com o número do volume (ADR006, tarefas #288 e #293).
 - As siglas CLR e COM têm a mesma tradução em todo o livro, igual à do livro do .NET: "ambiente comum de execução de linguagens" e "modelo de objetos componentes" (tarefa #279).
 - O livro liga os capítulos que tratam do mesmo assunto (genéricos, operadores em interfaces e construtores primários), o apêndice A ganha os marcos da Ecma e da ISO, o capítulo 17 diz quando cada fonte dá o cargo de uma pessoa, porque o do blog do .NET vem do perfil atual do autor, e o capítulo 6 diz o que Erik Meijer escreveu sobre a base do LINQ (tarefa #276).
 - A geração das figuras e as conferências dos apêndices e das referências cruzadas passam a usar os scripts do repositório central, no lugar das cópias do livro (tarefa #272).

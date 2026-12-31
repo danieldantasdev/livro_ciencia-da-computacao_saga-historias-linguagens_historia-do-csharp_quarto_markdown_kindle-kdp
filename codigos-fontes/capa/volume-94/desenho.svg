@@ -1,0 +1,13 @@
+<line x1="60" y1="200" x2="940" y2="200" stroke="#cdb37c" stroke-width="8"/>
+<line x1="60" y1="300" x2="940" y2="300" stroke="#cdb37c" stroke-width="8"/>
+<line x1="60" y1="400" x2="940" y2="400" stroke="#cdb37c" stroke-width="8"/>
+<line x1="60" y1="500" x2="940" y2="500" stroke="#cdb37c" stroke-width="8"/>
+<line x1="60" y1="600" x2="940" y2="600" stroke="#cdb37c" stroke-width="8"/>
+<path d="M205 505 C205 465 260 462 262 508 C264 560 170 565 158 495 C146 420 262 330 268 225 C271 150 222 130 205 215 C195 270 250 560 262 650 C270 715 190 730 184 680" fill="none" stroke="#f1e3bd" stroke-width="22"/>
+<path d="M158 495 C152 575 230 615 285 590 C345 560 325 440 232 442" fill="none" stroke="#f1e3bd" stroke-width="22"/>
+<line x1="485" y1="165" x2="465" y2="555" stroke="#f1e3bd" stroke-width="22"/>
+<line x1="595" y1="145" x2="575" y2="535" stroke="#f1e3bd" stroke-width="22"/>
+<line x1="410" y1="305" x2="650" y2="260" stroke="#f1e3bd" stroke-width="48"/>
+<line x1="410" y1="440" x2="650" y2="395" stroke="#f1e3bd" stroke-width="48"/>
+<ellipse cx="810" cy="350" rx="80" ry="50" fill="#f1e3bd" transform="rotate(-20 810 350)"/>
+<line x1="743" y1="372" x2="743" y2="740" stroke="#f1e3bd" stroke-width="18"/>

@@ -4,7 +4,7 @@
 - **Tipo:** contêineres
 - **Assunto:** testes
 - **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/scripts/`, `codigos-fontes/templates/`
-- **Última conferência:** 2026-12-28
+- **Última conferência:** 2026-12-30
 
 ```mermaid
 flowchart TD
@@ -12,7 +12,7 @@ flowchart TD
 
     subgraph central["Repositório central"]
         modelo["<b>Modelo de testes</b><br/>modelo-testes-livro.yml@v2<br/>Jobs: unitários, integração, arquitetura, conferências e diagramas"]
-        regras["<b>Regras de arquitetura</b><br/>regra-01 a regra-09, em sh"]
+        regras["<b>Regras de arquitetura</b><br/>regra-01 a regra-10, em sh"]
     end
 
     subgraph livro["Este livro"]

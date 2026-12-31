@@ -4,6 +4,8 @@
 - **Data:** 2026-12-27
 - **Tarefa:** #278
 
+> Alterado pelo [ADR006](ADR006-capa-com-selo-e-desenho.md): a capa muda de desenho, sem a faixa colorida e sem as cores do ADR003, e o número do volume vai para o selo. A coleção, a saga e o número do volume continuam nela.
+
 ## Contexto
 
 O repositório central passou a organizar os livros em coleção › saga › volume, na lista de `documentacoes/livros/`. O ADR004 descreve a organização anterior, de três sagas em Ciência da Computação, e põe o livro do .NET na saga Histórias das Plataformas e Frameworks.

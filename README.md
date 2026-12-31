@@ -1,4 +1,4 @@
-# A História do C#: da Origem ao Presente
+# A História do C#: do projeto COOL ao código aberto
 
 Livro da saga Histórias das Linguagens de Programação, volume 94: a história completa e detalhada da linguagem C#, da origem às versões atuais, com as decisões de design, o ecossistema, as pessoas e o contexto de mercado.
 
