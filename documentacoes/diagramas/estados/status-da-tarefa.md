@@ -4,7 +4,7 @@
 - **Tipo:** estados
 - **Assunto:** fluxo de trabalho
 - **Descreve:** o GitHub Project 20 deste repositório (linha "GitHub Project" do `CLAUDE.md`) e as skills `github-criar-tarefa`, `git-criar-branch`, `github-criar-pr` e `github-mesclar-pr` e o comando `tarefas-executar` do plugin `base`, que ficam no repositório central
-- **Última conferência:** 2026-12-30
+- **Última conferência:** 2026-12-31
 
 ```mermaid
 stateDiagram-v2

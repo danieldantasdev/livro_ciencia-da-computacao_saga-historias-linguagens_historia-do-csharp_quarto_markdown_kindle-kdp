@@ -1,6 +1,6 @@
 # Capa e identidade visual da saga
 
-A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em JPEG de 1600 x 2560 px (o tamanho ideal da KDP para a capa de e-book, em JPEG ou TIFF e RGB, segundo a página "What criteria does my eBook's cover image need to meet?" da KDP, lida em 16/12/2026). O desenho é o do repositório central, comum a todos os livros das sagas, e a decisão está no [ADR006](../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-com-selo-e-desenho.md).
+A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em JPEG de 1600 x 2560 px (o tamanho ideal da KDP para a capa de e-book, em JPEG ou TIFF e RGB, segundo a página "What criteria does my eBook's cover image need to meet?" da KDP, lida em 16/12/2026); a contracapa digital sai com 1920 x 2560 px, na proporção da tela do Kindle E-reader. O desenho é o do repositório central, comum a todos os livros das sagas, e a decisão está no [ADR006](../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-com-selo-e-desenho.md).
 
 ## Pastas
 
