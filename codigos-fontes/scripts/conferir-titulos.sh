@@ -5,6 +5,7 @@
 # Sem a pasta, lê os capítulos, os apêndices e os .qmd de codigos-fontes/.
 # Vê o título com "#" no começo da linha, inclusive dentro de citação (>) ou de item de lista, com ou sem
 # atributos ({#sec-x}); fica de fora o bloco de código e o fecho separado por espaço ("## Título ##").
+# Não vê o título em as listas marcadas com "(1)", "(a)", "ii." ou "#." e a definição (":   ## ...").
 # Não lê os nomes das partes no _quarto.yml nem o título sublinhado (que não perde o "#"), e acusa sem
 # necessidade a linha com essa forma em comentário HTML ou no cabeçalho YAML.
 
