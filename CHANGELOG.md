@@ -42,6 +42,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- O roteiro e o diagrama do envio à KDP passam a dizer tudo o que muda no rascunho antes da publicação: o EPUB, a capa, o subtítulo, a descrição e a série (tarefa #295).
 - Capítulos 3, 5, 8, 9 e 17 e referências: as páginas do arquivo de blogs da Microsoft deixam de ser dadas como sem data, e o livro informa a data da última atualização que elas marcam (tarefa #285).
 - Capítulos 7, 17 e 19 e apêndices: a data de maio de 2016 passa a ser dita como a de publicação da entrevista, as paráfrases recuperam as ressalvas das fontes, o C# 8.0 dos métodos de interface padrão ganha fonte, o livro passa a informar a data da última atualização das páginas sobre variância e dois títulos das referências são corrigidos (tarefa #283).
 - Os capítulos 7 e 19 trocam a motivação do `dynamic`, que as fontes citadas não afirmavam, pelos cenários que a equipe apontou antes do lançamento; o nome por extenso do COM ganha fonte, e a definição de COM no glossário muda junto (tarefa #281).
