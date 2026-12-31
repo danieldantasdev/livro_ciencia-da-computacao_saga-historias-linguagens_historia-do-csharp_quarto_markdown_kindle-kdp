@@ -68,7 +68,7 @@ Texto a colar no painel. É um rascunho do texto, a revisar com o Daniel; tem ce
 
 Envelhece com o tempo: a menção ao C# 15 na Parte V. A contracapa também diz "19 capítulos" e "C# 15": se um dos dois mudar, trocar o texto no `codigos-fontes/capa/volume-94/dados.env` e gerar as peças da capa e o livro de novo. A contagem de capítulos (19) confere com o `_quarto.yml`. Este texto não cita as 32 figuras do livro (em 18 capítulos, tarefas #159 a #164); o Daniel decide se vale citá-las na descrição.
 
-O rascunho salvo no painel em 20/12/2026 é anterior à troca de saga (ADR004) e à capa com selo e desenho (tarefa #293): antes de publicar, enviar a capa de novo, colar a descrição nova e criar a série com o nome novo.
+O rascunho salvo no painel em 20/12/2026 é anterior à troca de saga (ADR004), à capa com selo e desenho e ao subtítulo novo (tarefa #293): antes de publicar, enviar de novo o EPUB, gerado da `main`, e a capa, trocar o subtítulo, colar a descrição nova e criar a série com o nome novo.
 
 ## Série
 
