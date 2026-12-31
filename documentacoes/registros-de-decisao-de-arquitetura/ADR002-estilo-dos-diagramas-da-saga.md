@@ -2,6 +2,8 @@
 
 > Cópia do ADR002 do volume 2 da saga, adotada neste repositório na tarefa #46. A decisão vale para a saga: o texto abaixo fica como no volume 2, e "este" e "tarefa #102" se referem a ele.
 
+> Desde o [ADR006](ADR006-capa-com-selo-e-desenho.md), a capa usa só a Source Serif 4: a Inter continua nas figuras, mas não é mais "a mesma da capa".
+
 - **Situação:** Proposto
 - **Data:** 2026-12-16
 - **Tarefa:** #102

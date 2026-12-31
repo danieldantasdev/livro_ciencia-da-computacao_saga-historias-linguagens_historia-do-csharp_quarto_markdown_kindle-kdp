@@ -14,8 +14,8 @@ serie:
   volume: "94"
 
 book:
-  title: "A História do C#: da Origem ao Presente"
-  subtitle: "Origens, versões, decisões de design, ecossistema e pessoas"
+  title: "A História do C#"
+  subtitle: "Do projeto COOL ao código aberto"
   author: "Daniel Dantas"
   chapters:
     - index.qmd
@@ -60,6 +60,8 @@ book:
     - apendices/c-glossario.qmd
     - apendices/d-fontes.qmd
 
+contracapa: capa/volume-94/contracapa.jpg
+
 bibliography: referencias.bib
 link-citations: true
 filters:
@@ -103,14 +105,23 @@ format:
               \addcontentslinesaga{#1}{#2}{#3}}}
           \makeatother
           \usepackage{tikz}
-          \AtBeginDocument{%
+          \newcommand{\arquivocapa}{capa/volume-94/capa.jpg}
+          \newcommand{\arquivocontracapa}{capa/volume-94/contracapa.jpg}
+          \definecolor{fundocapa}{HTML}{43256B}
+          \AtBeginDocument{\IfFileExists{\arquivocapa}{%
             \thispagestyle{empty}%
-            \pagecolor[HTML]{1A0F3D}%
+            \pagecolor{fundocapa}%
             \begin{tikzpicture}[remember picture,overlay]
-            \definecolor{faixacolecao}{HTML}{B794F6}%
-            \fill[faixacolecao] (current page.north west) rectangle ([yshift=-0.07422\paperheight]current page.north east);
-            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-94/capa.jpg}};
+            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{\arquivocapa}};
             \end{tikzpicture}%
             \clearpage
             \nopagecolor
-            \setcounter{page}{1}}
+            \setcounter{page}{1}}{}}
+          \AtEndDocument{\IfFileExists{\arquivocontracapa}{%
+            \clearpage
+            \thispagestyle{empty}%
+            \pagecolor{fundocapa}%
+            \begin{tikzpicture}[remember picture,overlay]
+            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{\arquivocontracapa}};
+            \end{tikzpicture}%
+            \clearpage}{}}

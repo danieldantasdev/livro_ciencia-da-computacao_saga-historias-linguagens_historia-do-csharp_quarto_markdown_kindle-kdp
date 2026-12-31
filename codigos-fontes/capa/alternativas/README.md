@@ -1,6 +1,6 @@
 # Capas alternativas deste livro
 
-Na troca da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **B, o trocadilho**, na versão em índigo e lilás, ajustada a pedido dele: o `C` grande com os quatro sinais de mais saiu, e a capa ficou só com o código, um programa que executa `C`, `C++` e `C++++` e dá o foco na última saída (`b4-trocadilho-programa-roxa`). Ela virou a capa do livro (ADR003) e é gerada pelo `modelo.svg`; as outras, inclusive a versão clara (`b5`) e a capa anterior (`d`), ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. Todas têm 1600 x 2560 px. Os arquivos são de antes da saga e do número atuais: servem de referência de desenho e de cores, não de capa pronta.
+Na troca da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **B, o trocadilho**, na versão em índigo e lilás, ajustada a pedido dele: o `C` grande com os quatro sinais de mais saiu, e a capa ficou só com o código, um programa que executa `C`, `C++` e `C++++` e dá o foco na última saída (`b4-trocadilho-programa-roxa`). Ela foi a capa do livro (ADR003) até 30/12/2026, quando entrou a capa com selo e desenho ([ADR006](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-com-selo-e-desenho.md)); as outras, inclusive a versão clara (`b5`) e a capa anterior (`d`), ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. Todas têm 1600 x 2560 px. Os arquivos são de antes da saga e do número atuais: servem de referência de desenho e de cores, não de capa pronta.
 
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Na troca da capa, o Daniel pediu as variantes lado a lado para escolher. A escol
 | `b-trocadilho-clara` | `C`, `C++` e `C++++`; quatro sinais de mais encostados formam o sustenido de `C#` ao lado de um `C` grande | off-white `#F7F4EC` | Descartada: o `C` grande com os quatro sinais de mais saiu da capa |
 | `b2-trocadilho-roxa` | A mesma ideia, em índigo e lilás | índigo `#1A0F3D` | Descartada: o `C` grande com os quatro sinais de mais saiu da capa |
 | `b3-trocadilho-solto-roxa` | O mesmo trocadilho com os quatro sinais de mais separados, em grade de dois por dois | índigo `#1A0F3D` | Descartada: o `C` grande com os quatro sinais de mais saiu da capa |
-| `b4-trocadilho-programa-roxa` | Um programa em C# de oito linhas, tipado, com `const string maisMais = "++";` e `string nome = "C";`, que imprime `nome` e acrescenta `maisMais` a cada volta; o `dotnet run` mostra `C`, `C++` e `C++++`, com a última saída em destaque e o comentário "quatro + formam o sustenido" | índigo `#1A0F3D` | Escolhida (a capa em uso tem a mesma arte e as mesmas cores, com a faixa da coleção no alto, a saga nova e o "VOL. 94", ADR005) |
+| `b4-trocadilho-programa-roxa` | Um programa em C# de oito linhas, tipado, com `const string maisMais = "++";` e `string nome = "C";`, que imprime `nome` e acrescenta `maisMais` a cada volta; o `dotnet run` mostra `C`, `C++` e `C++++`, com a última saída em destaque e o comentário "quatro + formam o sustenido" | índigo `#1A0F3D` | Alternativa; a capa em uso até 30/12/2026 tinha a mesma arte e as mesmas cores, com a faixa da coleção no alto |
 | `b5-trocadilho-programa-clara` | A mesma capa, em off-white e roxo | off-white `#F7F4EC` | Alternativa: a versão clara da escolhida; o arquivo traz a saga e o número antigos, e por isso serve de referência de cores, não de capa pronta |
 | `c-desenho-tecnico` | Cinco faixas empilhadas (código-fonte C#, árvore sintática, Roslyn, IL e execução no .NET), com as chaves de compilação e de execução | índigo `#1A0F3D` | Alternativa |
 | `c2-desenho-tecnico-clara` | O mesmo desenho, em off-white e roxo | off-white `#F7F4EC` | Alternativa |
@@ -31,7 +31,7 @@ O script exige macOS (`qlmanage` e `sips`). Os SVG apontam para as fontes de `..
 
 ## Para trocar a capa em uso
 
-Uma alternativa vira a capa de verdade passando o conteúdo dela para o `codigo.svg` e as cores para o `dados.env` do volume, por uma tarefa própria e um ADR que substitua o [ADR003](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`).
+O desenho em uso é comum a todos os livros das sagas. Voltar a uma alternativa pede uma tarefa própria e um ADR que substitua o [ADR006](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR006-capa-com-selo-e-desenho.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`).
 
 ## O programa das variantes de código
 

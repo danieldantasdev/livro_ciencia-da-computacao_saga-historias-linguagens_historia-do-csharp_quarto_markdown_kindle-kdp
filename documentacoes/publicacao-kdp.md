@@ -21,7 +21,7 @@ As regras abaixo foram lidas para o livro do .NET nas páginas de ajuda da KDP e
 | Campo | Valor |
 | --- | --- |
 | Título | A História do C# |
-| Subtítulo | da Origem ao Presente |
+| Subtítulo | Do projeto COOL ao código aberto |
 | Coleção | O sistema e as linguagens: aparece na capa e no miolo; no painel, a série é a saga |
 | Série e volume | Histórias das Linguagens de Programação, volume 94 (detalhes na seção "Série") |
 | Autor | Daniel Dantas |
@@ -30,11 +30,11 @@ As regras abaixo foram lidas para o livro do .NET nas páginas de ajuda da KDP e
 | Capa | `codigos-fontes/capa/volume-94/capa.jpg` |
 | Arquivo | EPUB gerado por `quarto render --to epub` |
 
-Título e subtítulo são os da capa ("A História do C#" e "da Origem ao Presente"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 37 caracteres. O título do `_quarto.yml` ("A História do C#: da Origem ao Presente") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição. O campo `author` do `_quarto.yml` é "Daniel Dantas" (tarefa #155), e vai para os metadados do EPUB e do PDF.
+Título e subtítulo são os da capa ("A História do C#" e "Do projeto COOL ao código aberto"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 48 caracteres. O `_quarto.yml` traz o mesmo título e o mesmo subtítulo. O Daniel escolheu o subtítulo em 30/12/2026 (tarefa #293), no lugar de "da Origem ao Presente". O campo `author` do `_quarto.yml` é "Daniel Dantas" (tarefa #155), e vai para os metadados do EPUB e do PDF.
 
 ## Descrição da página
 
-Texto a colar no painel. É um rascunho do texto, a revisar com o Daniel; tem cerca de 2.580 caracteres (conferido em 22/12/2026), sem os sinais de menor e maior, que o painel lê como HTML, e o painel mostra o limite de 4.000. Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo.
+Texto a colar no painel. É um rascunho do texto, a revisar com o Daniel; tem cerca de 2.590 caracteres (conferido em 30/12/2026), sem os sinais de menor e maior, que o painel lê como HTML, e o painel mostra o limite de 4.000. Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo.
 
 > Quem escreve em C# usa, todo dia, decisões que alguém tomou antes: a sintaxe que parece natural, os recursos que chegaram versão após versão, o compilador que aceita ou recusa o que se digita. Poucas vezes a pessoa pergunta por que o C# é assim. Este livro faz essa pergunta e responde a ela com fontes, do mundo que existia antes da linguagem até o presente.
 >
@@ -66,9 +66,9 @@ Texto a colar no painel. É um rascunho do texto, a revisar com o Daniel; tem ce
 >
 > Este é o volume 94 da saga Histórias das Linguagens de Programação.
 
-Envelhece com o tempo: a menção ao C# 15 na Parte V. A contagem de capítulos (19) confere com o `_quarto.yml`. Este texto não cita as 32 figuras do livro (em 18 capítulos, tarefas #159 a #164); o Daniel decide se vale citá-las na descrição.
+Envelhece com o tempo: a menção ao C# 15 na Parte V. A contracapa também diz "19 capítulos" e "C# 15": se um dos dois mudar, trocar o texto no `codigos-fontes/capa/volume-94/dados.env` e gerar as peças da capa e o livro de novo. A contagem de capítulos (19) confere com o `_quarto.yml`. Este texto não cita as 32 figuras do livro (em 18 capítulos, tarefas #159 a #164); o Daniel decide se vale citá-las na descrição.
 
-O rascunho salvo no painel em 20/12/2026 é anterior à troca de saga (ADR004) e à capa com a coleção e o número do volume (tarefas #288 e #269): antes de publicar, enviar a capa de novo, colar a descrição nova e criar a série com o nome novo.
+O rascunho salvo no painel em 20/12/2026 é anterior à troca de saga (ADR004) e à capa com selo e desenho (tarefa #293): antes de publicar, enviar a capa de novo, colar a descrição nova e criar a série com o nome novo.
 
 ## Série
 
@@ -97,7 +97,7 @@ Descrição da série (o painel mostra o limite de 4.000). Os três títulos ("O
 >
 > Neste volume
 >
-> A História do C#, da Origem ao Presente. Conta o mundo anterior à linguagem (C, C++, Java, Delphi e a disputa com a Sun), o projeto COOL e o C# 1.0, o amadurecimento do C# 2.0 ao 5.0, o Roslyn e o design em aberto, o C# moderno até o C# 15, e as ferramentas, as pessoas e a comparação com Java, Kotlin, TypeScript e Rust.
+> A História do C#: do projeto COOL ao código aberto. Conta o mundo anterior à linguagem (C, C++, Java, Delphi e a disputa com a Sun), o projeto COOL e o C# 1.0, o amadurecimento do C# 2.0 ao 5.0, o Roslyn e o design em aberto, o C# moderno até o C# 15, e as ferramentas, as pessoas e a comparação com Java, Kotlin, TypeScript e Rust.
 >
 > Para quem é
 >
@@ -133,8 +133,8 @@ Podem ser trocadas depois da publicação.
 | --- | --- |
 | Texto | A `LICENSE` do repositório reserva todos os direitos a Daniel Dantas; a declaração de IA (texto como gerado por IA) está na seção "Decisões do Daniel" |
 | Figuras e imagens no miolo | 32 figuras em 18 capítulos (SVG e PNG, em `codigos-fontes/figuras/`, tarefas #159 a #164), desenhadas no repositório, sem fotografia nem imagem de terceiros; declaradas como geradas por IA (seção "Decisões do Daniel") |
-| Capa | Gerada de um modelo próprio em SVG (`codigos-fontes/capa/`), sem imagem de terceiros nem logotipo da linguagem ou da plataforma; o `modelo.svg` e o `codigo.svg` do volume 94 não referenciam arquivo externo; o programa mostrado (`maisMais`, `nome`, `C`, `C++`, `C++++`) é original, escrito para a capa |
-| Fontes da capa | Source Serif 4, Inter e JetBrains Mono, licença SIL OFL 1.1, que permite o uso comercial; as licenças estão em `codigos-fontes/capa/fontes/` |
+| Capa | Gerada de um modelo próprio em SVG (`codigos-fontes/capa/`), sem imagem de terceiros nem logotipo da linguagem ou da plataforma; o desenho (`volume-94/desenho.svg`), um dó sustenido na clave de sol, é original e não referencia arquivo externo |
+| Fontes da capa | Source Serif 4, licença SIL OFL 1.1, que permite o uso comercial; a licença está em `codigos-fontes/capa/fontes/`, com as da Inter e da JetBrains Mono, que só as capas alternativas e as figuras usam |
 | Citações literais | O `conferir-aspas.sh` acusa a segunda citação literal do mesmo capítulo; a leitura de cada citação contra a fonte continua sendo revisão humana |
 | Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`, com testes; não copia trechos de terceiros |
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
@@ -181,7 +181,7 @@ O preço e o plano de royalties entram aqui por decisão de 20/12/2026; as notas
 
 | Decisão | Situação |
 | --- | --- |
-| Título e subtítulo | Os da capa (`codigos-fontes/capa/volume-94/dados.env`): "A História do C#" e "da Origem ao Presente"; o Daniel confirma |
+| Título e subtítulo | Os da capa (`codigos-fontes/capa/volume-94/dados.env`): "A História do C#" e "Do projeto COOL ao código aberto". **Decidido pelo Daniel em 30/12/2026 (tarefa #293)**; a KDP não deixa mudar os dois depois da publicação |
 | Série | Proposta, a confirmar: "Histórias das Linguagens de Programação", ordenada, este livro como conteúdo principal, com o número 94 (**decidido em 28/12/2026**) |
 | Loja principal | **Decidido (20/12/2026): Amazon.com.br**, a mesma do livro do .NET |
 | Territórios | **Decidido (20/12/2026): todos os territórios** (direitos mundiais); o preço das outras lojas parte da loja principal e se confere no painel |
@@ -193,7 +193,9 @@ O preço e o plano de royalties entram aqui por decisão de 20/12/2026; as notas
 | ISBN | **Decidido (20/12/2026): sem ISBN no e-book**; a KDP atribui o ASIN |
 | Rascunho na v1.4.0 | A versão do rascunho (tarefa #28) termina com o livro completo no painel, sem enviar para revisão; a publicação em produção é a tarefa #69, na milestone `v1.5.0 · Publicação em produção` |
 | Capa no EPUB | **Decidido (tarefa #153), seguindo o livro do .NET:** o EPUB sai sem a capa dentro (sem `epub-cover-image` no `_quarto.yml`), porque a KDP não converteu o EPUB do livro do .NET com a capa e converteu o mesmo arquivo sem ela; a capa é o `capa.jpg` enviado à parte. **Só o EPUB sem capa vai à KDP.** Para ler com a capa, a linha de comando `quarto render --to epub -M epub-cover-image:capa/volume-94/capa.jpg --output-dir _book/com-capa` (tarefa #206, que trocou o perfil da #204) gera um segundo EPUB com o mesmo nome do primeiro, só em `_book/com-capa/`. Na CI e na release (tarefa #208), a entrada `capa-do-epub` do modelo central gera o mesmo arquivo com `-com-capa` no nome e o anexa à release, ao lado do EPUB da KDP. O EPUB com capa é só para leitura e nunca é enviado ao painel. Neste livro o EPUB sem capa subiu e foi convertido pelo painel no rascunho de 20/12/2026 |
-| Capa no PDF | **Decidido (20/12/2026, tarefa #197), seguindo o livro do .NET (tarefa #241, PR 242):** o PDF abre com a capa do volume em página inteira, antes da folha de rosto (`\AtBeginDocument` no `include-in-header` do `_quarto.yml`, com a capa centrada por `tikz` e ajustada pela altura da página sobre o fundo `#1A0F3D`, a parada do meio do degradê da capa de então; desde a tarefa #200 é o fundo liso da capa de código real, ADR003; o `include-before-body` do Quarto a poria depois do `\maketitle`, na página 2). O PDF fica com uma página a mais (427 contra 426) e cerca de 0,3 MB maior (3,8 MB contra 3,5 MB), o texto das 426 páginas do livro e a numeração não mudam, e o EPUB segue sem a capa dentro. Como o A5 é mais largo que a capa, sobram faixas nas laterais, na cor do fundo, com a faixa da coleção prolongada até a borda (tarefa #288); a aparência é do Daniel |
-| Capa de código real | **Decidido (20/12/2026, tarefa #200), seguindo o livro do .NET (tarefa #245, ADR003):** a capa troca os degraus das versões por um bloco de código sobre fundo índigo liso `#1A0F3D`, com o título no alto, a faixa da saga e o autor no pé; o programa é o `for` que imprime `C`, `C++` e `C++++` (trocadilho com os quatro sinais de mais que formam o sustenido de `C#`), em índigo e lilás, escolhido pelo Daniel entre as variantes de `codigos-fontes/capa/alternativas/` (tarefa #199). O arquivo a enviar na etapa de capa do painel continua sendo `codigos-fontes/capa/volume-94/capa.jpg` (1600 x 2560 px). A miniatura de 200 x 320 px foi vista; a da loja só aparece no painel, e a versão clara se obtém trocando as cores no `dados.env` e no `_quarto.yml`, porque o arquivo da `b5` traz a saga e o número antigos. A declaração de IA da capa segue na linha "Declaração de IA" |
-| Capa com a coleção | **Decidido (28/12/2026, tarefa #288, ADR005):** a capa segue o desenho do repositório central, com a coleção "O sistema e as linguagens" numa faixa no alto, a saga embaixo e o número do volume, "VOL. 94", à direita do nome do autor (tarefa #269). A arte e as cores continuam as da capa de código real; o Daniel escolheu o roxo entre três combinações. O rascunho no painel ainda tem a capa antiga: **reenviar o `capa.jpg`** |
+| Capa no PDF | **Decidido (20/12/2026, tarefa #197), seguindo o livro do .NET (tarefa #241, PR 242):** o PDF abre com a capa do volume em página inteira, antes da folha de rosto (`\AtBeginDocument` no `include-in-header` do `_quarto.yml`, com a capa centrada por `tikz` e ajustada pela altura da página sobre o fundo `#1A0F3D`, a parada do meio do degradê da capa de então; desde a tarefa #200 é o fundo liso da capa de código real, ADR003; o `include-before-body` do Quarto a poria depois do `\maketitle`, na página 2). O PDF fica com uma página a mais (427 contra 426) e cerca de 0,3 MB maior (3,8 MB contra 3,5 MB), o texto das 426 páginas do livro e a numeração não mudam, e o EPUB segue sem a capa dentro. Como o A5 é mais largo que a capa, sobram faixas nas laterais, na cor do fundo, que desde a tarefa #293 é a da coleção, `#43256B` (ADR006); a mesma tarefa pôs a contracapa na última página; a aparência é do Daniel |
+| Capa de código real | **Decidido (20/12/2026, tarefa #200), seguindo o livro do .NET (tarefa #245, ADR003):** a capa troca os degraus das versões por um bloco de código sobre fundo índigo liso `#1A0F3D`, com o título no alto, a faixa da saga e o autor no pé; o programa é o `for` que imprime `C`, `C++` e `C++++` (trocadilho com os quatro sinais de mais que formam o sustenido de `C#`), em índigo e lilás, escolhido pelo Daniel entre as variantes de `codigos-fontes/capa/alternativas/` (tarefa #199). **Substituída em 30/12/2026 pela capa com selo e desenho** (ADR006, abaixo) |
+| Capa com a coleção | **Decidido (28/12/2026, tarefa #288, ADR005):** a capa segue o desenho do repositório central, com a coleção "O sistema e as linguagens" numa faixa no alto, a saga embaixo e o número do volume, "VOL. 94", à direita do nome do autor (tarefa #269). **Substituída em 30/12/2026 pela capa com selo e desenho** (ADR006, abaixo); a coleção, a saga e o número continuam nela |
+| Capa com selo e desenho | **Decidido (30/12/2026, tarefa #293, ADR006):** a capa passa ao desenho comum das sagas, com o fundo na cor da coleção (`#43256b`), o título grande, o desenho de um dó sustenido na pauta, o selo com "VOL. 94" e uma contracapa. O arquivo a enviar na etapa de capa do painel continua sendo `codigos-fontes/capa/volume-94/capa.jpg` (1600 x 2560 px). O rascunho no painel ainda tem a capa antiga: **reenviar o `capa.jpg`**. A contracapa vai dentro do EPUB, na última página: conferir a conversão no Kindle Previewer e na prévia do painel. A linha "Declaração de IA" já cobre a capa |
+| Capa do livro impresso | **Peças geradas em 30/12/2026 (tarefa #293), a pedido do Daniel:** A5, papel creme, 452 páginas, com lombada de 1,13 polegada. O arquivo para o painel é `codigos-fontes/capa/volume-94/impressa-aberta.pdf`, e o retângulo branco fica vazio, porque é a KDP que põe o código de barras nele. Antes de enviar: conferir as medidas na ajuda da KDP e gerar as peças de novo se o miolo mudar de número de páginas. O PDF do miolo impresso, sem a capa e a contracapa dentro, ainda não existe |
 | Pré-venda e lançamento | **Decidido (22/12/2026): sem pré-venda, o lançamento é direto.** A data está a decidir e depende do fim da leitura final e do prazo de revisão da KDP; o passo a passo está no [plano de lançamento](plano-de-lancamento.md) |

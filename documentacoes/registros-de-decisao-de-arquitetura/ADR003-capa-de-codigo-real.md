@@ -1,6 +1,6 @@
 # ADR003: capa de código real
 
-- **Situação:** Proposto
+- **Situação:** Substituído por ADR006
 - **Data:** 2026-12-20
 - **Tarefa:** #200
 
