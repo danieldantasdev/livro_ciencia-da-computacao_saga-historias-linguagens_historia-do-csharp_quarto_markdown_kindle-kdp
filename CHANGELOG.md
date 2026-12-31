@@ -42,6 +42,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- O número das partes deixa de aparecer repetido no PDF, no sumário e na página de abertura de cada parte (tarefa #299).
 - A contracapa do EPUB deixa de ter a moldura branca no Kindle E-reader e passa a medir 1920 × 2560 (tarefa #297).
 - O roteiro e o diagrama do envio à KDP passam a dizer tudo o que muda no rascunho antes da publicação: o EPUB, a capa, o subtítulo, a descrição e a série (tarefa #295).
 - Capítulos 3, 5, 8, 9 e 17 e referências: as páginas do arquivo de blogs da Microsoft deixam de ser dadas como sem data, e o livro informa a data da última atualização que elas marcam (tarefa #285).

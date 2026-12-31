@@ -104,6 +104,14 @@ format:
                 \vbox to 0pt{\kern-7\baselineskip\hbox{\phantomsection}\vss}\fi}{}%
               \addcontentslinesaga{#1}{#2}{#3}}}
           \makeatother
+          \renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}
+          \newcommand{\entreparteenome}{\par\nobreak\vspace{20pt}}
+          \ExplSyntaxOn
+          \renewcommand{\partlineswithprefixformat}[3]{
+            \tl_set:Nn \l_tmpa_tl {#3}
+            \regex_replace_all:nnN {\s*·\s*} {\c{entreparteenome}} \l_tmpa_tl
+            \tl_use:N \l_tmpa_tl}
+          \ExplSyntaxOff
           \usepackage{tikz}
           \newcommand{\arquivocapa}{capa/volume-94/capa.jpg}
           \newcommand{\arquivocontracapa}{capa/volume-94/contracapa.jpg}
