@@ -50,7 +50,8 @@ Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos
 | v1.2.0 · Verificação de links | Conferência semanal dos links do `referencias.bib`. | 30/09/2027 |
 | v1.3.0 · Alinhamento com o .NET | Figuras do miolo, regras de texto que valem para os dois livros e tabela de status do README. | 31/10/2027 |
 | v1.4.0 · Rascunho na KDP | Capa, metadados, validação do EPUB no Kindle Previewer e rascunho completo na Amazon KDP, sem publicar. | 15/11/2027 |
-| v1.5.0 · Publicação em produção | Publicação do livro em produção na Amazon KDP e registro do lançamento. | 30/11/2027 |
+| v1.5.0 · Leitura final | Leitura final do livro e a versão com o EPUB e o PDF, sem enviar à Amazon KDP. | 15/01/2027 |
+| v1.6.0 · Publicação em produção | Publicação do livro em produção na Amazon KDP e registro do lançamento. | 30/11/2027 |
 
 ## Parte I. Antes do C# (1969–2001)
 
