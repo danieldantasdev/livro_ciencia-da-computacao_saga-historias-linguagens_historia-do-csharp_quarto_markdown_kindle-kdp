@@ -5,6 +5,8 @@
 # Sem a pasta, lê os capítulos, os apêndices e os .qmd de codigos-fontes/.
 # Vê o título com "#" no começo da linha, inclusive dentro de citação (>) ou de item de lista, com ou sem
 # atributos ({#sec-x}); fica de fora o bloco de código e o fecho separado por espaço ("## Título ##").
+# Não lê os nomes das partes no _quarto.yml nem o título sublinhado (que não perde o "#"), e acusa sem
+# necessidade a linha com essa forma em comentário HTML ou no cabeçalho YAML.
 
 if [ -n "$1" ]; then
   set -- "$1"/*.qmd
@@ -21,11 +23,12 @@ for arquivo in "$@"; do
   achados=$(LC_ALL=C awk -v nome="$(basename "$arquivo")" '
     match($0, /^[ \t]*(```+|~~~+)/) {
       cerca = substr($0, RSTART, RLENGTH); sub(/^[ \t]*/, "", cerca)
-      if (aberta == "") aberta = cerca
+      # três crases seguidas de outra crase na mesma linha são código em linha, e não abertura de bloco
+      if (aberta == "") { if (cerca ~ /^~/ || index(substr($0, RSTART + RLENGTH), "`") == 0) aberta = cerca }
       else if (index(cerca, aberta) == 1) aberta = ""
     }
     aberta != "" { next }
-    /^(>[ \t]*|([-*+]|[0-9]+\.)[ \t]+)*#+[ \t]/ {
+    /^(>[ \t]*|([-*+]|([0-9]+|[A-Za-z])[.)])[ \t]+)*#+[ \t]/ {
       titulo = $0
       sub(/[ \t\r]+$/, "", titulo)
       sub(/[ \t]*\{[^}]*\}$/, "", titulo)
