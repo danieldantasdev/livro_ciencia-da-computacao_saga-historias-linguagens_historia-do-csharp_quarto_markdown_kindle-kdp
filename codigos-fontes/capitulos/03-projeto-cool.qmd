@@ -11,7 +11,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ## Conteúdo
 
-### Quem projetou o C#
+### Quem projetou o C\#
 
 Nem todo capítulo de história tem a sorte de contar com o depoimento do protagonista. Este tem. Entre agosto de 2003 e fevereiro de 2004, Bill Venners e Bruce Eckel, da Artima, publicaram uma série de entrevistas com Anders Hejlsberg, feita em Redmond em 30 de julho de 2003. A primeira parte, "The C# Design Process", é a fonte principal desta seção [@artima-2003-processo].
 
@@ -29,7 +29,7 @@ Na mesma entrevista, ele faz um contraste com o trabalho anterior: o Turbo Pasca
 
 Uma ressalva de método: esse é o processo que Hejlsberg descreve em 2003, depois de lançadas as duas primeiras versões da linguagem. A entrevista não diz como a equipe trabalhava em 1998 ou 1999, e o livro não projeta o processo de 2003 para trás.
 
-### COOL: o codinome e o nome C#
+### COOL: o codinome e o nome C\#
 
 O nome COOL aparece em uma única fonte deste capítulo: uma entrevista de Richard Morris com Hejlsberg, publicada em 2009 na seção "Geek of the Week" do Simple-Talk [@redgate-2009-hejlsberg]. Segundo o que ele diz ali, COOL era o codinome da linguagem e queria dizer *C-style Object Oriented Language* (linguagem orientada a objetos tipo C) [@redgate-2009-hejlsberg].
 
