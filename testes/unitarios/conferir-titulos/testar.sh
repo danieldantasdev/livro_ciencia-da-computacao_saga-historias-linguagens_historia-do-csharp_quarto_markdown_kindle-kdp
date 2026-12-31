@@ -36,6 +36,20 @@ caso "cerca menor dentro da maior" 0 '````md\n```\n## O C#\n````\n'
 
 caso "depois de um bloco recuado" 1 '  ```sh\nls\n  ```\n## O C#\n'
 
+caso "título em bloco recuado" 0 '  ```md\n## O C#\n  ```\n'
+caso "título em bloco de til" 0 '~~~md\n## O C#\n~~~\n'
+caso "cerca fechada com outro recuo" 1 '  ```sh\nls\n```\n## O C#\n'
+
+# Raiz do livro: sem argumento, lê também os .qmd de codigos-fontes/ e exige as duas pastas.
+mkdir -p "$tmp/livro/codigos-fontes"
+printf 'texto\n' >"$tmp/livro/codigos-fontes/index.qmd"
+(cd "$tmp/livro" && sh "$script" >/dev/null 2>&1)
+[ $? = 2 ] || { echo "FALHOU raiz sem capítulos nem apêndices: esperado status 2"; falhas=1; }
+mkdir -p "$tmp/livro/codigos-fontes/capitulos" "$tmp/livro/codigos-fontes/apendices"
+printf '## O C#\n' >"$tmp/livro/codigos-fontes/index.qmd"
+(cd "$tmp/livro" && sh "$script" >/dev/null 2>&1)
+[ $? = 1 ] || { echo "FALHOU título num .qmd de codigos-fontes/: esperado status 1"; falhas=1; }
+
 # Entrada vazia: pasta sem .qmd e raiz sem as pastas do livro.
 sh "$script" "$tmp/nao-existe" >/dev/null 2>&1
 [ $? = 2 ] || { echo "FALHOU pasta sem .qmd: esperado status 2"; falhas=1; }

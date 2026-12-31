@@ -23,7 +23,6 @@ for arquivo in "$@"; do
       cerca = substr($0, RSTART, RLENGTH); sub(/^[ \t]*/, "", cerca)
       if (aberta == "") aberta = cerca
       else if (index(cerca, aberta) == 1) aberta = ""
-      next
     }
     aberta != "" { next }
     /^(>[ \t]*|([-*+]|[0-9]+\.)[ \t]+)*#+[ \t]/ {
