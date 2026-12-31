@@ -20,7 +20,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- A versão 1.5.0 passa a ser a Leitura final, sem envio à Amazon KDP, e a publicação em produção passa para a versão 1.6.0, como no livro do .NET (tarefa #302).
+- A versão 1.5.0 passa a ser a Leitura final, sem envio à Amazon KDP, e a publicação em produção passa para a versão 1.6.0, com os mesmos temas e a mesma ordem do livro do .NET (tarefa #302).
 - O livro passa a ter o número definitivo: é o volume 94 da saga Histórias das Linguagens de Programação, também na capa. As remissões ao livro do .NET citam o volume 28 da saga Histórias dos Ambientes de Execução (tarefa #269).
 - O livro passa a se chamar "A História do C#", com o subtítulo "Do projeto COOL ao código aberto", na capa, no miolo e nos dados da KDP (tarefa #293).
 - A capa passa ao desenho comum das sagas: fundo na cor da coleção, um dó sustenido na pauta e o selo com o número do volume (ADR006, tarefas #288 e #293).

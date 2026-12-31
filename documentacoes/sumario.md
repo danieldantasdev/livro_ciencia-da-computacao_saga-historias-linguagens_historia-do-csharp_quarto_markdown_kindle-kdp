@@ -4,7 +4,7 @@ Sumário aprovado pelo Daniel em 14/12/2026. Escopo: a linguagem C#, o compilado
 
 **Todas as datas e números de versão abaixo são hipóteses de planejamento e estão a verificar** na pesquisa de cada capítulo (ver [fontes a pesquisar](fontes-a-pesquisar.md)). Os objetivos descrevem o que o capítulo deve cumprir, não fatos já conferidos.
 
-Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos, resumo e exercícios. As páginas são estimativas (formato A5, total de cerca de 520 páginas). O cronograma é de cerca de um capítulo por semana, de janeiro a agosto de 2027, com a revisão e a publicação em setembro.
+Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos, resumo e exercícios. As páginas são estimativas (formato A5, total de cerca de 520 páginas). O cronograma é de cerca de um capítulo por semana, de janeiro a agosto de 2027, com a revisão em setembro e a publicação em novembro.
 
 ## Visão geral
 
@@ -287,4 +287,4 @@ Fontes: os capítulos escritos, `documentacoes/glossario.md` e `documentacoes/fo
 
 ## Cronograma e esforço
 
-Estimativa de 1,5 hora de trabalho por página (pesquisa, escrita, exemplos e exercícios), registrada em cada tarefa. A revisão do livro inteiro e a preparação do rascunho na KDP (capa, metadados, validação no Kindle Previewer) ficam em setembro de 2027, nas milestones v0.9.0 (revisão) e v1.2.0 (rascunho).
+Estimativa de 1,5 hora de trabalho por página (pesquisa, escrita, exemplos e exercícios), registrada em cada tarefa. A revisão do livro inteiro e a preparação do rascunho na KDP (capa, metadados, validação no Kindle Previewer) ficam em setembro de 2027, nas milestones v0.9.0 (revisão) e v1.4.0 (rascunho). A data da v1.5.0 (leitura final) foi definida em 31/12/2026, e as outras são do plano original.

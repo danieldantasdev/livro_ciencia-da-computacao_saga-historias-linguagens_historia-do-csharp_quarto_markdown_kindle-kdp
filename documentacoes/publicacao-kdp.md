@@ -139,7 +139,7 @@ Podem ser trocadas depois da publicação.
 | Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`, com testes; não copia trechos de terceiros |
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
 
-Ficou sem conferir: o código de exemplo contra licenças de terceiros, trecho a trecho, e a leitura das citações uma a uma contra as fontes; a leitura final do livro cobre as duas.
+Ficou sem conferir: o código de exemplo contra licenças de terceiros, trecho a trecho, e a leitura das citações uma a uma contra as fontes; a leitura final (tarefa #303) não as lista.
 
 ## Página do autor
 
@@ -153,7 +153,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o `ajustar-epub.sh` roda sozinho, como `post-render`, e o arquivo sai em `codigos-fontes/_book/`; é esse que sobe ao painel, e nunca o de `_book/com-capa/`, que tem o mesmo nome e leva a capa dentro. Se o arquivo vier da release, é o EPUB sem `-com-capa` no nome. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release.
 2. Abrir o EPUB no Kindle Previewer (o fluxo está no diagrama [do EPUB ao painel da KDP](diagramas/processos/do-epub-ao-painel-da-kdp.md)) e corrigir os avisos; no livro do .NET, o aviso "Cover not specified" foi o esperado, porque a capa vai à parte, e ainda não se sabe se vale neste livro.
-3. Terminar a leitura final do livro. A grafia do nome citado nos agradecimentos foi corrigida na tarefa #216; o EPUB enviado ao painel antes dela tem a grafia antiga e precisa ser enviado de novo, gerado depois do merge da #216.
+3. Terminar a leitura final do livro (tarefa #303, v1.5.0). A grafia do nome citado nos agradecimentos foi corrigida na tarefa #216; o EPUB enviado ao painel antes dela tem a grafia antiga e precisa ser enviado de novo, gerado depois do merge da #216.
 
 **No painel (Kindle eBook)**
 
@@ -168,6 +168,10 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
 2. Abrir o PR que fecha a #28 (`Closes #28`). Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão na branch com `changelog-versao --fechar v1.4.0 --tema "Rascunho na KDP"`; depois do merge, o workflow `publicar` cria a tag, o release e a milestone fechada.
+
+**Fechar a versão 1.5.0 (leitura final)**
+
+1. Abrir o PR que fecha a #303 (`Closes #303`), com o que a leitura mudou registrado no `CHANGELOG.md`. Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.5.0 --tema "Leitura final"`. Nada é enviado à KDP.
 
 **Depois da publicação (v1.6.0, tarefa #69)**
 
