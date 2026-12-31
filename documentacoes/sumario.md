@@ -4,7 +4,7 @@ Sumário aprovado pelo Daniel em 14/12/2026. Escopo: a linguagem C#, o compilado
 
 **Todas as datas e números de versão abaixo são hipóteses de planejamento e estão a verificar** na pesquisa de cada capítulo (ver [fontes a pesquisar](fontes-a-pesquisar.md)). Os objetivos descrevem o que o capítulo deve cumprir, não fatos já conferidos.
 
-Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos, resumo e exercícios. As páginas são estimativas (formato A5, total de cerca de 520 páginas). O cronograma é de cerca de um capítulo por semana, de janeiro a agosto de 2027, com a revisão e a publicação em setembro.
+Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos, resumo e exercícios. As páginas são estimativas (formato A5, total de cerca de 520 páginas). O cronograma é de cerca de um capítulo por semana, de janeiro a agosto de 2027, com a revisão em setembro e a publicação em novembro.
 
 ## Visão geral
 
@@ -50,7 +50,8 @@ Cada capítulo segue a estrutura do repositório: objetivos, conteúdo, exemplos
 | v1.2.0 · Verificação de links | Conferência semanal dos links do `referencias.bib`. | 30/09/2027 |
 | v1.3.0 · Alinhamento com o .NET | Figuras do miolo, regras de texto que valem para os dois livros e tabela de status do README. | 31/10/2027 |
 | v1.4.0 · Rascunho na KDP | Capa, metadados, validação do EPUB no Kindle Previewer e rascunho completo na Amazon KDP, sem publicar. | 15/11/2027 |
-| v1.5.0 · Publicação em produção | Publicação do livro em produção na Amazon KDP e registro do lançamento. | 30/11/2027 |
+| v1.5.0 · Leitura final | Leitura final do livro e a versão com o EPUB e o PDF, sem enviar à Amazon KDP. | 15/01/2027 |
+| v1.6.0 · Publicação em produção | Publicação do livro em produção na Amazon KDP e registro do lançamento. | 30/11/2027 |
 
 ## Parte I. Antes do C# (1969–2001)
 
@@ -286,4 +287,4 @@ Fontes: os capítulos escritos, `documentacoes/glossario.md` e `documentacoes/fo
 
 ## Cronograma e esforço
 
-Estimativa de 1,5 hora de trabalho por página (pesquisa, escrita, exemplos e exercícios), registrada em cada tarefa. A revisão do livro inteiro e a preparação do rascunho na KDP (capa, metadados, validação no Kindle Previewer) ficam em setembro de 2027, nas milestones v0.9.0 (revisão) e v1.2.0 (rascunho).
+Estimativa de 1,5 hora de trabalho por página (pesquisa, escrita, exemplos e exercícios), registrada em cada tarefa. A revisão do livro inteiro e a preparação do rascunho na KDP (capa, metadados, validação no Kindle Previewer) ficam em setembro de 2027, nas milestones v0.9.0 (revisão) e v1.4.0 (rascunho). A data da v1.5.0 (leitura final) foi definida em 31/12/2026, e as outras são do plano original.

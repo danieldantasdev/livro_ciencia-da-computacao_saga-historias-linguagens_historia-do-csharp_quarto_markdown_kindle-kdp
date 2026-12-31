@@ -1,6 +1,6 @@
 # Publicação na Amazon KDP
 
-Dados que vão ao painel da KDP para o volume 94, *A História do C#*. A versão 1.4.0 · Rascunho na KDP (tarefa #28) deixa o livro como **rascunho** no painel, sem enviá-lo para a revisão da Amazon; a publicação em produção é a tarefa #69, na versão 1.5.0. O documento segue o molde do [livro do .NET](https://github.com/danieldantasdev/livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp/blob/main/documentacoes/publicacao-kdp.md), que já passou pelo painel.
+Dados que vão ao painel da KDP para o volume 94, *A História do C#*. A versão 1.4.0 · Rascunho na KDP (tarefa #28) deixa o livro como **rascunho** no painel, sem enviá-lo para a revisão da Amazon; a versão 1.5.0 · Leitura final (tarefa #303) é a leitura final do autor, também sem envio; a publicação em produção é a tarefa #69, na versão 1.6.0. O documento segue o molde do [livro do .NET](https://github.com/danieldantasdev/livro_ciencia-da-computacao_saga-historias-ambientes_historia-do-dotnet_quarto_markdown_kindle-kdp/blob/main/documentacoes/publicacao-kdp.md), que já passou pelo painel.
 
 **O repositório é público hoje (20/12/2026)**, por causa da cota do GitHub Actions, e voltará a ser privado. Por decisão do Daniel de 20/12/2026, o preço e o plano de royalties ficam registrados aqui, como no livro do .NET, mesmo com o repositório público. Continuam fora do arquivo as notas do painel e o ASIN de um rascunho: o Daniel os anota fora do repositório. O que está aqui são os campos, o que o livro já permite preencher e o que falta decidir. Onde a tabela diz "A decidir", o valor é do Daniel.
 
@@ -139,7 +139,7 @@ Podem ser trocadas depois da publicação.
 | Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`, com testes; não copia trechos de terceiros |
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
 
-Ficou sem conferir: o código de exemplo contra licenças de terceiros, trecho a trecho, e a leitura das citações uma a uma contra as fontes; a leitura final do livro cobre as duas.
+Ficou sem conferir: o código de exemplo contra licenças de terceiros, trecho a trecho, e a leitura das citações uma a uma contra as fontes; a leitura final (tarefa #303) não as lista.
 
 ## Página do autor
 
@@ -153,7 +153,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o `ajustar-epub.sh` roda sozinho, como `post-render`, e o arquivo sai em `codigos-fontes/_book/`; é esse que sobe ao painel, e nunca o de `_book/com-capa/`, que tem o mesmo nome e leva a capa dentro. Se o arquivo vier da release, é o EPUB sem `-com-capa` no nome. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release.
 2. Abrir o EPUB no Kindle Previewer (o fluxo está no diagrama [do EPUB ao painel da KDP](diagramas/processos/do-epub-ao-painel-da-kdp.md)) e corrigir os avisos; no livro do .NET, o aviso "Cover not specified" foi o esperado, porque a capa vai à parte, e ainda não se sabe se vale neste livro.
-3. Terminar a leitura final do livro. A grafia do nome citado nos agradecimentos foi corrigida na tarefa #216; o EPUB enviado ao painel antes dela tem a grafia antiga e precisa ser enviado de novo, gerado depois do merge da #216.
+3. Terminar a leitura final do livro (tarefa #303, v1.5.0). A grafia do nome citado nos agradecimentos foi corrigida na tarefa #216; o EPUB enviado ao painel antes dela tem a grafia antiga e precisa ser enviado de novo, gerado depois do merge da #216.
 
 **No painel (Kindle eBook)**
 
@@ -169,11 +169,15 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
 2. Abrir o PR que fecha a #28 (`Closes #28`). Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão na branch com `changelog-versao --fechar v1.4.0 --tema "Rascunho na KDP"`; depois do merge, o workflow `publicar` cria a tag, o release e a milestone fechada.
 
-**Depois da publicação (v1.5.0, tarefa #69)**
+**Fechar a versão 1.5.0 (leitura final)**
+
+1. Abrir o PR que fecha a #303 (`Closes #303`), com o que a leitura mudou registrado no `CHANGELOG.md`. Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.5.0 --tema "Leitura final"`. Nada é enviado à KDP.
+
+**Depois da publicação (v1.6.0, tarefa #69)**
 
 1. Conferir a página no ar e anotar o link e o ASIN.
 2. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`, no mesmo PR que fecha a #69, para não precisar de outro depois do merge.
-3. Ao mesclar o PR que fecha a #69, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.5.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
+3. Ao mesclar o PR que fecha a #69, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.6.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
 
 ## Decisões do Daniel
 
@@ -191,7 +195,7 @@ O preço e o plano de royalties entram aqui por decisão de 20/12/2026; as notas
 | Declaração de IA | **Decidido (20/12/2026): declarar texto, capa e figuras do miolo como gerados por IA**, como no livro do .NET, porque foram criados com uma ferramenta de IA sob a direção do autor (a KDP chama de "gerado por IA" o que uma ferramenta de IA criou, mesmo com edição depois). Traduções: nenhuma. As respostas dadas no painel ficam fora deste arquivo |
 | DRM | **Decidido (20/12/2026): com DRM.** Conferir na tela do painel se a escolha pode ser desfeita depois da publicação; essa regra não foi relida e se confere no painel |
 | ISBN | **Decidido (20/12/2026): sem ISBN no e-book**; a KDP atribui o ASIN |
-| Rascunho na v1.4.0 | A versão do rascunho (tarefa #28) termina com o livro completo no painel, sem enviar para revisão; a publicação em produção é a tarefa #69, na milestone `v1.5.0 · Publicação em produção` |
+| Rascunho na v1.4.0 | A versão do rascunho (tarefa #28) termina com o livro completo no painel, sem enviar para revisão; a publicação em produção é a tarefa #69, na milestone `v1.6.0 · Publicação em produção` |
 | Capa no EPUB | **Decidido (tarefa #153), seguindo o livro do .NET:** o EPUB sai sem a capa dentro (sem `epub-cover-image` no `_quarto.yml`), porque a KDP não converteu o EPUB do livro do .NET com a capa e converteu o mesmo arquivo sem ela; a capa é o `capa.jpg` enviado à parte. **Só o EPUB sem capa vai à KDP.** Para ler com a capa, a linha de comando `quarto render --to epub -M epub-cover-image:capa/volume-94/capa.jpg --output-dir _book/com-capa` (tarefa #206, que trocou o perfil da #204) gera um segundo EPUB com o mesmo nome do primeiro, só em `_book/com-capa/`. Na CI e na release (tarefa #208), a entrada `capa-do-epub` do modelo central gera o mesmo arquivo com `-com-capa` no nome e o anexa à release, ao lado do EPUB da KDP. O EPUB com capa é só para leitura e nunca é enviado ao painel. Neste livro o EPUB sem capa subiu e foi convertido pelo painel no rascunho de 20/12/2026 |
 | Capa no PDF | **Decidido (20/12/2026, tarefa #197), seguindo o livro do .NET (tarefa #241, PR 242):** o PDF abre com a capa do volume em página inteira, antes da folha de rosto (`\AtBeginDocument` no `include-in-header` do `_quarto.yml`, com a capa centrada por `tikz` e ajustada pela altura da página sobre o fundo `#1A0F3D`, a parada do meio do degradê da capa de então; desde a tarefa #200 é o fundo liso da capa de código real, ADR003; o `include-before-body` do Quarto a poria depois do `\maketitle`, na página 2). O PDF fica com uma página a mais (427 contra 426) e cerca de 0,3 MB maior (3,8 MB contra 3,5 MB), o texto das 426 páginas do livro e a numeração não mudam, e o EPUB segue sem a capa dentro. Como o A5 é mais largo que a capa, sobram faixas nas laterais, na cor do fundo, que desde a tarefa #293 é a da coleção, `#43256B` (ADR006); a mesma tarefa pôs a contracapa na última página; a aparência é do Daniel |
 | Capa de código real | **Decidido (20/12/2026, tarefa #200), seguindo o livro do .NET (tarefa #245, ADR003):** a capa troca os degraus das versões por um bloco de código sobre fundo índigo liso `#1A0F3D`, com o título no alto, a faixa da saga e o autor no pé; o programa é o `for` que imprime `C`, `C++` e `C++++` (trocadilho com os quatro sinais de mais que formam o sustenido de `C#`), em índigo e lilás, escolhido pelo Daniel entre as variantes de `codigos-fontes/capa/alternativas/` (tarefa #199). **Substituída em 30/12/2026 pela capa com selo e desenho** (ADR006, abaixo) |
