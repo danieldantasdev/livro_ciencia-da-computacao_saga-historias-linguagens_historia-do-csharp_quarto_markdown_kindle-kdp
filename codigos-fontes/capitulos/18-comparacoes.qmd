@@ -372,7 +372,7 @@ No programa em Kotlin, de onde vêm `delay` e `runBlocking`?
 
 Resposta: da biblioteca kotlinx.coroutines, que o exemplo traz como dependência na versão 1.11.0; a linguagem dá a palavra-chave `suspend`, e a biblioteca dá a espera e o executor. A proposta de design chama as corrotinas de um conceito que cobre em parte o `async`/`await` [@kotlin-keep-corrotinas].
 
-### Exemplo 3: o que a RFC 2394 afirma sobre o C#
+### Exemplo 3: o que a RFC 2394 afirma sobre o C\#
 
 O que a RFC 2394 do Rust permite afirmar sobre a relação do Rust com o C#?
 

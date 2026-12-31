@@ -17,7 +17,7 @@ flowchart TD
         filtro["<b>Filtro da referência</b><br/>templates/referencia-inteira.lua<br/>Junta a palavra e o número da referência num link só"]
         capa["<b>Capa</b><br/>capa/<br/>Modelo, fontes, volume-94/ (dados, desenho, capa.jpg, contracapa.jpg e peças do livro impresso) e alternativas/ (prévias das capas alternativas), gerados por gerar-capa.sh (cópia do script do repositório central); a capa vai à parte para o painel da KDP"]
         quarto["<b>Quarto</b><br/>_quarto.yml<br/>Partes, ordem dos capítulos e os formatos EPUB e PDF"]
-        conferencia["<b>Conferência do texto</b><br/>scripts/, em sh<br/>Termos, aspas, fontes, versões, citações, siglas, glossário e status do README; apêndices e referências vêm do repositório central (a pasta traz também o renderizar-diagramas.sh, de apoio)"]
+        conferencia["<b>Conferência do texto</b><br/>scripts/, em sh<br/>Termos, aspas, fontes, versões, títulos, citações, siglas, glossário e status do README; apêndices e referências vêm do repositório central (a pasta traz também o renderizar-diagramas.sh, de apoio)"]
         livro["<b>Livro gerado</b><br/>_book/<br/>O EPUB e o PDF; o EPUB com capa, só para leitura, sai em com-capa/ no comando local e com -com-capa no nome na release"]
     end
 

@@ -130,7 +130,7 @@ Podemos agora resumir, em uma tabela, o que as fontes do capítulo dizem que cad
 
 A tabela registra as intenções declaradas pelos autores. Quanto ao que cada linguagem deixava em aberto, tratamos como interpretação, porque as fontes primárias do capítulo não discutem as falhas das suas próprias linguagens do ponto de vista de quem faria o C# depois. Duas leituras, apresentadas como nossas, ajudam a organizar o resto do livro. A primeira: o C era propositalmente pequeno e voltado a sistemas, de modo que não oferecia, na própria linguagem, os recursos de organização de programas que o C++ foi buscar no Simula. A segunda: o C++ preservou a eficiência do C e, por isso mesmo, manteve o modelo de compilação e de execução do C; o Java, por contraste, foi apresentado pela Sun com um ambiente de execução próprio, a máquina virtual, e voltado à rede. O capítulo [-@sec-projeto-cool] compara algumas decisões do C# com as do Java e do C++, sem afirmar o que se herdou de quem.
 
-### Da família ao C#
+### Da família ao C\#
 
 Em dezembro de 2026, a documentação da Microsoft registra que o C# 1.0, lançado em janeiro de 2002 com o Visual Studio .NET, se parecia muito com o Java, e que isso, na época, significava atingir os objetivos iniciais de projeto, que o texto descreve como uma linguagem orientada a objetos simples, moderna e de propósito geral [@msl-historia-csharp]. A mesma página afirma que o C# 1.0 foi uma alternativa viável ao Java na plataforma Windows [@msl-historia-csharp]. Como o capítulo [-@sec-introducao] já avisou, essa data de janeiro de 2002 é a que a página atribui; o capítulo [-@sec-csharp-1] conta o lançamento oficial do Visual Studio .NET, e as datas da plataforma ficam para *A História do .NET*, volume 28 da saga *Histórias dos Ambientes de Execução*.
 
@@ -150,7 +150,7 @@ Pergunta: pela @fig-linha-do-tempo-antes-do-csharp, quantos meses separam o anú
 
 Resposta: o anúncio foi em 23 de maio de 1995 e a versão 1.0 em 23 de janeiro de 1996, o que dá 8 meses [@sun-1995-java; @javasoft-1996-java10].
 
-### Exemplo 2: o mesmo programa em C e em C#
+### Exemplo 2: o mesmo programa em C e em C\#
 
 Volte à abertura do capítulo. Liste, em relação ao C, uma construção que o C# dispensa: por exemplo, o `#include`, a função `main` explícita e o `return 0`. Em seguida, liste uma construção que o C# tem e o C não tem: por exemplo, o `foreach` e a interpolação de cadeias de caracteres com `$`. A lista não conta a história, mas mostra, em poucas linhas de código, o que mudou entre 1973 e 2026.
 
