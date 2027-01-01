@@ -23,7 +23,7 @@ flowchart TD
     previewer -->|"há defeito"| tarefa
     previewer -->|"certo"| kdp{{"Daniel salva o rascunho<br/>e envia para revisão"}}
     kdp --> venda(["Livro à venda"])
-    venda -->|"tarefa #69, v1.6.0"| publicar
+    venda -->|"tarefa #69"| publicar
 
     classDef humano stroke-dasharray: 5 5
     class daniel,merge,previewer,kdp humano
