@@ -15,7 +15,7 @@ flowchart TD
     subgraph daniel["Daniel"]
         previewer["Abre o EPUB no Kindle Previewer"]
         avisos{"Há avisos?"}
-        leitura["Leitura final e conferências<br/>v1.5.0, tarefa #303"]
+        leitura["Leitura final<br/>v1.5.0, tarefa #303"]
     end
 
     subgraph painel["Painel da KDP, Kindle eBook"]
