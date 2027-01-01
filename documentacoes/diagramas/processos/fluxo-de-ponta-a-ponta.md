@@ -23,10 +23,10 @@ flowchart TD
     previewer -->|"há defeito"| tarefa
     previewer -->|"certo"| kdp{{"Daniel salva o rascunho<br/>e envia para revisão"}}
     kdp --> venda(["Livro à venda"])
-    venda -->|"tarefa #69, v1.6.0"| publicar
+    venda -->|"tarefa #69"| publicar
 
     classDef humano stroke-dasharray: 5 5
     class daniel,merge,previewer,kdp humano
 ```
 
-**Legenda:** borda tracejada: o Daniel decide ou faz. Barras laterais: automático. O envio à KDP não depende do release: o arquivo sai da `main`, e o merge da tarefa #69, depois da publicação, é o que cria o release v1.6.0. Este é o mapa; o detalhe está em [da tarefa ao release](da-tarefa-ao-release.md), [status da tarefa](../estados/status-da-tarefa.md), [publicar depois do merge](../sequencias/publicar-depois-do-merge.md), [do EPUB ao painel da KDP](do-epub-ao-painel-da-kdp.md) e [verificação semanal de links](verificacao-semanal-de-links.md). O começo da ideia até a tarefa é o do [mapa do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/documentacoes/diagramas/processos/fluxo-de-ponta-a-ponta.md).
+**Legenda:** borda tracejada: o Daniel decide ou faz. Barras laterais: automático. O envio à KDP não depende do release: o arquivo sai da `main`, e o merge da tarefa #69, depois da publicação, é o que cria o release da publicação. Este é o mapa; o detalhe está em [da tarefa ao release](da-tarefa-ao-release.md), [status da tarefa](../estados/status-da-tarefa.md), [publicar depois do merge](../sequencias/publicar-depois-do-merge.md), [do EPUB ao painel da KDP](do-epub-ao-painel-da-kdp.md) e [verificação semanal de links](verificacao-semanal-de-links.md). O começo da ideia até a tarefa é o do [mapa do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/documentacoes/diagramas/processos/fluxo-de-ponta-a-ponta.md).

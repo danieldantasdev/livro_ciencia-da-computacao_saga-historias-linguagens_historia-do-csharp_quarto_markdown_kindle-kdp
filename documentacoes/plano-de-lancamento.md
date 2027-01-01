@@ -8,7 +8,7 @@ Decidido em 22/12/2026: não há pré-venda, o lançamento é direto, e este liv
 
 | Passo | Quem | Depende de |
 | --- | --- | --- |
-| Conferir o EPUB no Kindle Previewer (a leitura final, tarefa #303, foi feita em 31/12/2026) | autor | EPUB gerado da `main`, na #69 |
+| Conferir o EPUB no Kindle Previewer (depois da leitura final, tarefa #303) | autor | EPUB gerado da `main`, na #69 |
 | Preencher o painel com os textos do [publicacao-kdp.md](publicacao-kdp.md) | autor | título e subtítulo, série e categorias a confirmar |
 | Marcar a declaração de IA, o KDP Select e o DRM no painel | autor | decididos em 20/12/2026: declarar texto, capa e figuras como gerados por IA, participar do KDP Select e usar DRM |
 | Conferir a prévia no painel e enviar para revisão | autor | livro lido e prévia sem erro |
