@@ -6,8 +6,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [1.5.0] · Leitura final - 2026-12-31
+
 ### Adicionado
 
+- Leitura final do autor no PDF e no EPUB, em 31 de dezembro de 2026, sem correções apontadas (tarefa #303).
 - Peças da capa do livro impresso em A5, com a lombada para 452 páginas (tarefa #293).
 - Contracapa na última página do PDF e do EPUB, inclusive o da KDP (tarefa #293).
 - Página da coleção, depois do prefácio: a coleção, a saga e o volume, com os números e os nomes da capa, e as sagas da coleção (tarefas #289 e #299).

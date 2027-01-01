@@ -24,8 +24,8 @@ timeline
         18 de dezembro de 2026 : v0.6.0 Parte V : v0.7.0 Parte VI : v0.8.0 Apêndices : v0.9.0 Revisão geral : v1.0.0 Testes : v1.1.0 Diagramas
         19 de dezembro de 2026 : v1.2.0 Verificação de links : v1.3.0 Alinhamento com o .NET
         20 de dezembro de 2026 : v1.4.0 Rascunho na KDP
+        31 de dezembro de 2026 : v1.5.0 Leitura final
     section C#, planejadas
-        15 de janeiro de 2027 : v1.5.0 Leitura final
         30 de novembro de 2027 : v1.6.0 Publicação em produção
 ```
 

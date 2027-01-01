@@ -153,7 +153,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o `ajustar-epub.sh` roda sozinho, como `post-render`, e o arquivo sai em `codigos-fontes/_book/`; é esse que sobe ao painel, e nunca o de `_book/com-capa/`, que tem o mesmo nome e leva a capa dentro. Se o arquivo vier da release, é o EPUB sem `-com-capa` no nome. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release.
 2. Abrir o EPUB no Kindle Previewer (o fluxo está no diagrama [do EPUB ao painel da KDP](diagramas/processos/do-epub-ao-painel-da-kdp.md)) e corrigir os avisos; no livro do .NET, o aviso "Cover not specified" foi o esperado, porque a capa vai à parte, e ainda não se sabe se vale neste livro.
-3. Terminar a leitura final do livro (tarefa #303, v1.5.0). A grafia do nome citado nos agradecimentos foi corrigida na tarefa #216; o EPUB enviado ao painel antes dela tem a grafia antiga e precisa ser enviado de novo, gerado depois do merge da #216.
+3. A leitura final do livro (tarefa #303, v1.5.0) foi feita em 31/12/2026. A grafia do nome citado nos agradecimentos foi corrigida na tarefa #216; o EPUB enviado ao painel antes dela tem a grafia antiga e precisa ser enviado de novo, gerado depois do merge da #216.
 
 **No painel (Kindle eBook)**
 
